@@ -1,0 +1,689 @@
+order_id,date,zone,city,payment,status,product_id,name,category,size,qty,unit_price,amount
+NF-0007,2026-09-01,Outside city,Rawalpindi,Bank transfer,Delivered,WILD-OLIVE-OIL-250-ML,Wild Olive Oil,Oils,250 ML,1,1400,1400
+NF-0095,2026-09-01,Outside city,Karachi,Easypaisa/JazzCash,Delivered,GOND-KATEERA-250-G,Gond Kateera,Seasonal Health,250 G,2,500,1000
+NF-0316,2026-09-01,Outside city,Rawalpindi,Easypaisa/JazzCash,Delivered,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,1,3000,3000
+NF-0354,2026-09-01,Outside city,Peshawar,Bank transfer,Delivered,SUNFLOWER-SEEDS-250-G,Sunflower Seeds,Rice and Dry Fruits,250 G,3,400,1200
+NF-0354,2026-09-01,Outside city,Peshawar,Bank transfer,Delivered,KALI-HAREER-250-G,Kali Hareer,Hair and Body Care,250 G,2,500,1000
+NF-0358,2026-09-01,Inside city,Islamabad,Cash on delivery,Delivered,MUSTARD-OIL-500-ML,Mustard Oil,Oils,500 ML,1,400,400
+NF-0358,2026-09-01,Inside city,Islamabad,Cash on delivery,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0358,2026-09-01,Inside city,Islamabad,Cash on delivery,Delivered,SESAME-OIL-1-L,Sesame Oil,Oils,1 L,1,2400,2400
+NF-0010,2026-09-02,Outside city,Peshawar,Cash on delivery,Cancelled,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0010,2026-09-02,Outside city,Peshawar,Cash on delivery,Cancelled,HONEY-SIDR-BERI-LARGE-BEE-450G,Honey Sidr(Beri Large bee)450g,Kitchen Must Haves,,2,2250,4500
+NF-0035,2026-09-02,Outside city,Peshawar,Bank transfer,Delivered,WILD-OLIVE-OIL-250-ML,Wild Olive Oil,Oils,250 ML,1,1400,1400
+NF-0142,2026-09-02,Outside city,Multan,Cash on delivery,Delivered,WILD-OLIVE-OIL-500-ML,Wild Olive Oil,Oils,500 ML,3,2800,8400
+NF-0142,2026-09-02,Outside city,Multan,Cash on delivery,Delivered,DAAGHI-1-KG,Daaghi,Rice and Dry Fruits,1 KG,3,340,1020
+NF-0351,2026-09-02,Inside city,Islamabad,Cash on delivery,Delivered,DENTAL-POWDER-TEETH-CLEANER-60-G,Dental Powder (teeth cleaner),Herbal Blends,60 G,1,250,250
+NF-0355,2026-09-02,Inside city,Islamabad,Cash on delivery,Delivered,WILD-OLIVE-OIL-110-ML,Wild Olive Oil,Oils,110 ML,3,700,2100
+NF-0355,2026-09-02,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-1-L,Taramira Oil,Oils,1 L,1,1600,1600
+NF-0257,2026-09-03,Outside city,Karachi,Easypaisa/JazzCash,Delivered,MUSTARD-OIL-1-L,Mustard Oil,Oils,1 L,2,800,1600
+NF-0257,2026-09-03,Outside city,Karachi,Easypaisa/JazzCash,Delivered,BLACK-SEED-OIL-1-L,Black Seed Oil,Oils,1 L,1,6000,6000
+NF-0312,2026-09-03,Outside city,Karachi,Cash on delivery,Cancelled,DENTAL-POWDER-TEETH-CLEANER-60-G,Dental Powder (teeth cleaner),Herbal Blends,60 G,2,250,500
+NF-0312,2026-09-03,Outside city,Karachi,Cash on delivery,Cancelled,ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,1,170,170
+NF-0312,2026-09-03,Outside city,Karachi,Cash on delivery,Cancelled,HAREER-250-G,Hareer,Hair and Body Care,250 G,1,200,200
+NF-0380,2026-09-03,Outside city,Peshawar,Cash on delivery,Delivered,TARAMIRA-OIL-500-ML,Taramira Oil,Oils,500 ML,3,800,2400
+NF-0393,2026-09-03,Outside city,Karachi,Cash on delivery,Cancelled,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0020,2026-09-04,Inside city,Islamabad,Cash on delivery,Delivered,COCONUT-OIL-1-L,Coconut Oil,Oils,1 L,1,3200,3200
+NF-0068,2026-09-04,Inside city,Islamabad,Bank transfer,Delivered,HONEY-SIDR-BERI-SMALL-BEE-450G,Honey Sidr(Beri Small bee)450g,Kitchen Must Haves,,1,2700,2700
+NF-0181,2026-09-04,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1,1100,1100
+NF-0282,2026-09-04,Outside city,Karachi,Bank transfer,Delivered,POPPY-SEED-OIL-110-ML,Poppy Seed Oil,Oils,110 ML,1,800,800
+NF-0282,2026-09-04,Outside city,Karachi,Bank transfer,Delivered,ALMOND-MASSAGE-OIL-1-L,Almond Massage Oil,Oils,1 L,1,6000,6000
+NF-0320,2026-09-04,Outside city,Rawalpindi,Cash on delivery,Delivered,PISTACHIO-250-G,Pistachio,Rice and Dry Fruits,250 G,1,2500,2500
+NF-0320,2026-09-04,Outside city,Rawalpindi,Cash on delivery,Delivered,BLACK-SEED-OIL-250-ML,Black Seed Oil,Oils,250 ML,1,1500,1500
+NF-0320,2026-09-04,Outside city,Rawalpindi,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,1,2800,2800
+NF-0326,2026-09-04,Inside city,Islamabad,Cash on delivery,Delivered,DESI-GHEE-1KG,Desi Ghee 1KG,Kitchen Must Haves,,2,3300,6600
+NF-0349,2026-09-04,Outside city,Rawalpindi,Cash on delivery,Delivered,HAAZMA-PHAKKI-DIGESTIVE-70-G,Haazma phakki (digestive),Herbal Blends,70 G,2,250,500
+NF-0349,2026-09-04,Outside city,Rawalpindi,Cash on delivery,Delivered,METHRAY-250-G,Methray,Masala and Spices,250 G,1,130,130
+NF-0349,2026-09-04,Outside city,Rawalpindi,Cash on delivery,Delivered,HONEY-SIDR-BERI-LARGE-BEE-150G,Honey Sidr(Beri Large bee)150g,Kitchen Must Haves,,2,750,1500
+NF-0164,2026-09-05,Inside city,Islamabad,Cash on delivery,Delivered,ILAICHI-BARI-INDIAN-250-G,ilaichi(Bari) Indian,Masala and Spices,250 G,2,2100,4200
+NF-0090,2026-09-06,Inside city,Islamabad,Cash on delivery,Delivered,METHRAY-250-G,Methray,Masala and Spices,250 G,1,130,130
+NF-0090,2026-09-06,Inside city,Islamabad,Cash on delivery,Delivered,WALNUT-250-G,Walnut,Rice and Dry Fruits,250 G,1,800,800
+NF-0136,2026-09-06,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-1-L,Almond Massage Oil,Oils,1 L,3,6000,18000
+NF-0170,2026-09-06,Inside city,Islamabad,Cash on delivery,Delivered,BLACK-SEED-OIL-250-ML,Black Seed Oil,Oils,250 ML,3,1500,4500
+NF-0314,2026-09-06,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,1,600,600
+NF-0377,2026-09-06,Outside city,Multan,Easypaisa/JazzCash,Delivered,HONEY-SIDR-BERI-LARGE-BEE-950G,Honey Sidr(Beri Large bee)950g,Kitchen Must Haves,,1,4700,4700
+NF-0377,2026-09-06,Outside city,Multan,Easypaisa/JazzCash,Delivered,WILD-OLIVE-OIL-500-ML,Wild Olive Oil,Oils,500 ML,1,2800,2800
+NF-0008,2026-09-07,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,PUMPKIN-SEEDS-250-G,Pumpkin Seeds,Rice and Dry Fruits,250 G,1,600,600
+NF-0060,2026-09-07,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1,1100,1100
+NF-0123,2026-09-07,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,JAIFAL-250-G,Jaifal,Masala and Spices,250 G,1,600,600
+NF-0190,2026-09-07,Inside city,Islamabad,Cash on delivery,Delivered,SOUNF-250-G,Sounf,Masala and Spices,250 G,1,200,200
+NF-0193,2026-09-07,Inside city,Islamabad,Cash on delivery,Delivered,ISPAGHOL-CHILKA-250-G,Ispaghol Chilka,Seasonal Health,250 G,1,1050,1050
+NF-0318,2026-09-07,Inside city,Islamabad,Cash on delivery,Delivered,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,1,3000,3000
+NF-0318,2026-09-07,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-1-L,Almond Massage Oil,Oils,1 L,1,6000,6000
+NF-0098,2026-09-08,Inside city,Islamabad,Cash on delivery,Returned,TARAMIRA-OIL-1-L,Taramira Oil,Oils,1 L,1,1600,1600
+NF-0098,2026-09-08,Inside city,Islamabad,Cash on delivery,Returned,SUGAR-FREE-AATA-1-KG,Sugar Free AATA,Kitchen Must Haves,1 KG,1,400,400
+NF-0098,2026-09-08,Inside city,Islamabad,Cash on delivery,Returned,HONEY-SIDR-BERI-SMALL-BEE-950G,Honey Sidr(Beri Small bee)950g,Kitchen Must Haves,,1,5700,5700
+NF-0051,2026-09-09,Outside city,Karachi,Easypaisa/JazzCash,Delivered,MIRCH-DHARA-250-G,Mirch Dhara,Masala and Spices,250 G,1,300,300
+NF-0109,2026-09-09,Outside city,Peshawar,Bank transfer,Delivered,SOYBEAN-OIL-500-ML,Soybean Oil,Oils,500 ML,2,500,1000
+NF-0109,2026-09-09,Outside city,Peshawar,Bank transfer,Delivered,WILD-OLIVE-OIL-1-L,Wild Olive Oil,Oils,1 L,1,5600,5600
+NF-0392,2026-09-09,Outside city,Peshawar,Cash on delivery,Delivered,MISRI-250-G,Misri,Masala and Spices,250 G,1,150,150
+NF-0392,2026-09-09,Outside city,Peshawar,Cash on delivery,Delivered,DAAGHI-1-KG,Daaghi,Rice and Dry Fruits,1 KG,1,340,340
+NF-0392,2026-09-09,Outside city,Peshawar,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-60-ML,Olive Oil Pomace (Imported),Oils,60 ML,1,350,350
+NF-0079,2026-09-10,Inside city,Islamabad,Cash on delivery,Delivered,POPPY-SEED-OIL-60-ML,Poppy Seed Oil,Oils,60 ML,1,400,400
+NF-0141,2026-09-10,Inside city,Islamabad,Cash on delivery,Delivered,COCONUT-OIL-1-L,Coconut Oil,Oils,1 L,3,3200,9600
+NF-0231,2026-09-10,Outside city,Multan,Easypaisa/JazzCash,Delivered,DESI-GHEE-500G,Desi Ghee 500G,Kitchen Must Haves,,1,1700,1700
+NF-0253,2026-09-10,Inside city,Islamabad,Easypaisa/JazzCash,Returned,CASTOR-OIL-110-ML,Castor Oil,Oils,110 ML,1,400,400
+NF-0297,2026-09-10,Inside city,Islamabad,Cash on delivery,Delivered,MIRCH-DHARA-250-G,Mirch Dhara,Masala and Spices,250 G,2,300,600
+NF-0361,2026-09-10,Inside city,Islamabad,Cash on delivery,Delivered,FRESH-JAMUN-VINEGAR-250-ML,Fresh Jamun Vinegar,Herbal Blends,250 ML,3,600,1800
+NF-0037,2026-09-11,Inside city,Islamabad,Cash on delivery,Delivered,CHAAT-MASALA-120-G,Chaat Masala,Murabba and Masalas,120 G,2,200,400
+NF-0037,2026-09-11,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1,1100,1100
+NF-0102,2026-09-11,Inside city,Islamabad,Bank transfer,Delivered,ISPAGHOL-CHILKA-250-G,Ispaghol Chilka,Seasonal Health,250 G,1,1050,1050
+NF-0102,2026-09-11,Inside city,Islamabad,Bank transfer,Delivered,HONEY-SIDR-BERI-SMALL-BEE-450G,Honey Sidr(Beri Small bee)450g,Kitchen Must Haves,,1,2700,2700
+NF-0175,2026-09-11,Inside city,Islamabad,Cash on delivery,Delivered,FRESH-JAMUN-VINEGAR-250-ML,Fresh Jamun Vinegar,Herbal Blends,250 ML,1,600,600
+NF-0175,2026-09-11,Inside city,Islamabad,Cash on delivery,Delivered,COCONUT-OIL-1-L,Coconut Oil,Oils,1 L,2,3200,6400
+NF-0175,2026-09-11,Inside city,Islamabad,Cash on delivery,Delivered,GOND-KATEERA-250-G,Gond Kateera,Seasonal Health,250 G,2,500,1000
+NF-0194,2026-09-11,Inside city,Islamabad,Cash on delivery,Delivered,CASHEW-SALTED-250-G,Cashew(salted),Rice and Dry Fruits,250 G,1,950,950
+NF-0194,2026-09-11,Inside city,Islamabad,Cash on delivery,Delivered,BAHERA-250-G,Bahera,Hair and Body Care,250 G,1,160,160
+NF-0194,2026-09-11,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-250-ML,Almond Massage Oil,Oils,250 ML,3,1500,4500
+NF-0145,2026-09-12,Outside city,Rawalpindi,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-1-L,Almond Massage Oil,Oils,1 L,1,6000,6000
+NF-0145,2026-09-12,Outside city,Rawalpindi,Cash on delivery,Delivered,FLAX-SEED-250-G,Flax Seed,Seasonal Health,250 G,1,150,150
+NF-0145,2026-09-12,Outside city,Rawalpindi,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1,1100,1100
+NF-0030,2026-09-13,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,HONEY-SIDR-BERI-SMALL-BEE-150G,Honey Sidr(Beri Small bee)150g,Kitchen Must Haves,,3,900,2700
+NF-0030,2026-09-13,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SUNFLOWER-SEEDS-250-G,Sunflower Seeds,Rice and Dry Fruits,250 G,3,400,1200
+NF-0030,2026-09-13,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0202,2026-09-13,Outside city,Karachi,Cash on delivery,Delivered,CHIA-SEED-250-G,Chia Seed,Seasonal Health,250 G,1,400,400
+NF-0202,2026-09-13,Outside city,Karachi,Cash on delivery,Delivered,COCONUT-OIL-500-ML,Coconut Oil,Oils,500 ML,1,1600,1600
+NF-0292,2026-09-13,Outside city,Karachi,Bank transfer,Delivered,REETHA-250-G,Reetha,Hair and Body Care,250 G,1,130,130
+NF-0033,2026-09-14,Inside city,Islamabad,Bank transfer,Delivered,IMLI-250-G,Imli,Masala and Spices,250 G,2,150,300
+NF-0033,2026-09-14,Inside city,Islamabad,Bank transfer,Delivered,ILAICHI-BARI-250-G,ilaichi(Bari),Masala and Spices,250 G,3,1250,3750
+NF-0289,2026-09-14,Inside city,Islamabad,Cash on delivery,Cancelled,ALMOND-MASSAGE-OIL-1-L,Almond Massage Oil,Oils,1 L,1,6000,6000
+NF-0289,2026-09-14,Inside city,Islamabad,Cash on delivery,Cancelled,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,2,1100,2200
+NF-0289,2026-09-14,Inside city,Islamabad,Cash on delivery,Cancelled,ZARSHAK-100-G,Zarshak,Hair and Body Care,100 G,1,300,300
+NF-0388,2026-09-14,Inside city,Islamabad,Cash on delivery,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0388,2026-09-14,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-1-L,Onion Seed Oil,Oils,1 L,1,24000,24000
+NF-0288,2026-09-15,Outside city,Karachi,Cash on delivery,Delivered,ONION-SEED-OIL-500-ML,Onion Seed Oil,Oils,500 ML,1,12000,12000
+NF-0107,2026-09-16,Outside city,Lahore,Cash on delivery,Delivered,KHASHKHASH-250-G,Khashkhash,Seasonal Health,250 G,1,400,400
+NF-0116,2026-09-16,Inside city,Islamabad,Cash on delivery,Delivered,MIRCH-POWDER-250-G,Mirch Powder,Masala and Spices,250 G,3,320,960
+NF-0116,2026-09-16,Inside city,Islamabad,Cash on delivery,Delivered,BESAN-1-KG,Besan,Kitchen Must Haves,1 KG,2,380,760
+NF-0116,2026-09-16,Inside city,Islamabad,Cash on delivery,Delivered,WILD-OLIVE-OIL-1-L,Wild Olive Oil,Oils,1 L,2,5600,11200
+NF-0169,2026-09-17,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,1,600,600
+NF-0264,2026-09-17,Inside city,Islamabad,Cash on delivery,Delivered,WALNUT-250-G,Walnut,Rice and Dry Fruits,250 G,2,800,1600
+NF-0070,2026-09-18,Outside city,Lahore,Cash on delivery,Returned,METHRAY-250-G,Methray,Masala and Spices,250 G,1,130,130
+NF-0245,2026-09-18,Inside city,Islamabad,Cash on delivery,Delivered,MIRCH-POWDER-250-G,Mirch Powder,Masala and Spices,250 G,2,320,640
+NF-0245,2026-09-18,Inside city,Islamabad,Cash on delivery,Delivered,HONEY-SIDR-BERI-LARGE-BEE-150G,Honey Sidr(Beri Large bee)150g,Kitchen Must Haves,,1,750,750
+NF-0114,2026-09-19,Outside city,Peshawar,Bank transfer,Delivered,WILD-OLIVE-OIL-110-ML,Wild Olive Oil,Oils,110 ML,2,700,1400
+NF-0237,2026-09-19,Outside city,Multan,Cash on delivery,Delivered,CANOLA-OIL-500-ML,Canola Oil,Oils,500 ML,1,450,450
+NF-0293,2026-09-20,Outside city,Karachi,Cash on delivery,Delivered,SHIKA-KAI-250-G,Shika kai,Hair and Body Care,250 G,2,200,400
+NF-0293,2026-09-20,Outside city,Karachi,Cash on delivery,Delivered,SOYBEAN-OIL-1-L,Soybean Oil,Oils,1 L,1,1000,1000
+NF-0294,2026-09-20,Inside city,Islamabad,Cash on delivery,Delivered,COCONUT-OIL-1-L,Coconut Oil,Oils,1 L,1,3200,3200
+NF-0294,2026-09-20,Inside city,Islamabad,Cash on delivery,Delivered,DESI-GHEE-700G,Desi Ghee 700G,Kitchen Must Haves,,1,2400,2400
+NF-0129,2026-09-21,Inside city,Islamabad,Cash on delivery,Delivered,GULQAND-1KG,Gulqand 1kg,Murabba and Masalas,,1,500,500
+NF-0208,2026-09-21,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,1,3000,3000
+NF-0233,2026-09-21,Outside city,Lahore,Easypaisa/JazzCash,Delivered,ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,3,2250,6750
+NF-0233,2026-09-21,Outside city,Lahore,Easypaisa/JazzCash,Delivered,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1,1100,1100
+NF-0233,2026-09-21,Outside city,Lahore,Easypaisa/JazzCash,Delivered,MIRCH-KASHMIRI-250-G,Mirch Kashmiri,Masala and Spices,250 G,3,320,960
+NF-0246,2026-09-21,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,1,600,600
+NF-0246,2026-09-21,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,OLIVE-OIL-POMACE-IMPORTED-1-L,Olive Oil Pomace (Imported),Oils,1 L,1,4400,4400
+NF-0249,2026-09-21,Inside city,Islamabad,Bank transfer,Delivered,MULTANI-MITTI-250-G,Multani Mitti,Hair and Body Care,250 G,2,50,100
+NF-0249,2026-09-21,Inside city,Islamabad,Bank transfer,Delivered,PINK-HIMALAYAN-SALT-1-KG,Pink Himalayan Salt,Kitchen Must Haves,1 KG,1,120,120
+NF-0249,2026-09-21,Inside city,Islamabad,Bank transfer,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0304,2026-09-21,Inside city,Islamabad,Cash on delivery,Delivered,SESAME-OIL-500-ML,Sesame Oil,Oils,500 ML,1,1200,1200
+NF-0304,2026-09-21,Inside city,Islamabad,Cash on delivery,Delivered,SESAME-OIL-250-ML,Sesame Oil,Oils,250 ML,1,600,600
+NF-0304,2026-09-21,Inside city,Islamabad,Cash on delivery,Delivered,FLAX-SEED-OIL-500-ML,Flax Seed Oil,Oils,500 ML,1,1200,1200
+NF-0036,2026-09-22,Inside city,Islamabad,Cash on delivery,Returned,AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,2,600,1200
+NF-0036,2026-09-22,Inside city,Islamabad,Cash on delivery,Returned,ILAICHI-BARI-INDIAN-250-G,ilaichi(Bari) Indian,Masala and Spices,250 G,1,2100,2100
+NF-0094,2026-09-22,Outside city,Peshawar,Bank transfer,Delivered,ANAAR-DAANA-KHATTA-250-G,Anaar Daana (Khatta),Masala and Spices,250 G,3,800,2400
+NF-0094,2026-09-22,Outside city,Peshawar,Bank transfer,Delivered,KALI-MIRCH-250-G,Kali Mirch,Masala and Spices,250 G,1,800,800
+NF-0229,2026-09-22,Outside city,Lahore,Bank transfer,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,1,6000,6000
+NF-0229,2026-09-22,Outside city,Lahore,Bank transfer,Delivered,DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,1,250,250
+NF-0276,2026-09-22,Inside city,Islamabad,Cash on delivery,Delivered,PHOOL-MAKHANAY-250-G,Phool Makhanay,Seasonal Health,250 G,2,1300,2600
+NF-0276,2026-09-22,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,1,6000,6000
+NF-0276,2026-09-22,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-1-L,Olive Oil Extra Virgin (Imported),Oils,1 L,2,5600,11200
+NF-0382,2026-09-22,Inside city,Islamabad,Cash on delivery,Delivered,AALU-BUKHARA-KABULI-SOUR-250-G,Aalu bukhara Kabuli(Sour),Masala and Spices,250 G,2,500,1000
+NF-0053,2026-09-23,Outside city,Rawalpindi,Cash on delivery,Delivered,HONEY-SIDR-BERI-SMALL-BEE-950G,Honey Sidr(Beri Small bee)950g,Kitchen Must Haves,,1,5700,5700
+NF-0056,2026-09-23,Inside city,Islamabad,Cash on delivery,Delivered,WILD-OLIVE-OIL-250-ML,Wild Olive Oil,Oils,250 ML,2,1400,2800
+NF-0056,2026-09-23,Inside city,Islamabad,Cash on delivery,Delivered,CHAAT-MASALA-120-G,Chaat Masala,Murabba and Masalas,120 G,1,200,200
+NF-0056,2026-09-23,Inside city,Islamabad,Cash on delivery,Delivered,GARAM-MASALA-POWDER-250-G,Garam Masala Powder,Murabba and Masalas,250 G,2,650,1300
+NF-0167,2026-09-23,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,2,2800,5600
+NF-0336,2026-09-23,Outside city,Rawalpindi,Cash on delivery,Cancelled,HONEY-SIDR-BERI-LARGE-BEE-950G,Honey Sidr(Beri Large bee)950g,Kitchen Must Haves,,1,4700,4700
+NF-0269,2026-09-24,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ALMOND-EDIBLE-OIL-1-L,Almond Edible Oil,Oils,1 L,1,9000,9000
+NF-0269,2026-09-24,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,2,6000,12000
+NF-0279,2026-09-24,Inside city,Islamabad,Bank transfer,Delivered,BLACK-SESAME-SEEDS-250-G,Black Sesame Seeds,Seasonal Health,250 G,1,250,250
+NF-0279,2026-09-24,Inside city,Islamabad,Bank transfer,Delivered,BASMATI-SUPER-1-KG,Basmati Super,Rice and Dry Fruits,1 KG,2,380,760
+NF-0343,2026-09-24,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,DAAR-CHEENI-SALON-250-G,Daar Cheeni (Salon),Masala and Spices,250 G,1,600,600
+NF-0343,2026-09-24,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0343,2026-09-24,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ALMOND-EDIBLE-OIL-110-ML,Almond Edible Oil,Oils,110 ML,2,1150,2300
+NF-0004,2026-09-25,Inside city,Islamabad,Cash on delivery,Delivered,MAGHAZ-KADDU-250-G,Maghaz Kaddu,Seasonal Health,250 G,3,600,1800
+NF-0004,2026-09-25,Inside city,Islamabad,Cash on delivery,Delivered,HONEY-SIDR-BERI-LARGE-BEE-150G,Honey Sidr(Beri Large bee)150g,Kitchen Must Haves,,1,750,750
+NF-0004,2026-09-25,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,1,2800,2800
+NF-0024,2026-09-25,Inside city,Islamabad,Bank transfer,Delivered,FLAX-SEED-250-G,Flax Seed,Seasonal Health,250 G,1,150,150
+NF-0024,2026-09-25,Inside city,Islamabad,Bank transfer,Delivered,CHIA-SEED-250-G,Chia Seed,Seasonal Health,250 G,1,400,400
+NF-0104,2026-09-25,Outside city,Peshawar,Easypaisa/JazzCash,Delivered,CANOLA-OIL-500-ML,Canola Oil,Oils,500 ML,1,450,450
+NF-0207,2026-09-25,Inside city,Islamabad,Cash on delivery,Delivered,BADYAN-KHATAYI-250-G,Badyan Khatayi,Masala and Spices,250 G,2,450,900
+NF-0207,2026-09-25,Inside city,Islamabad,Cash on delivery,Delivered,FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,1,600,600
+NF-0207,2026-09-25,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,1,2800,2800
+NF-0227,2026-09-25,Outside city,Lahore,Bank transfer,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0227,2026-09-25,Outside city,Lahore,Bank transfer,Delivered,HONEY-SIDR-BERI-LARGE-BEE-150G,Honey Sidr(Beri Large bee)150g,Kitchen Must Haves,,1,750,750
+NF-0111,2026-09-26,Outside city,Rawalpindi,Cash on delivery,Cancelled,RAI-DANA-250-G,Rai Dana,Masala and Spices,250 G,1,500,500
+NF-0157,2026-09-26,Outside city,Peshawar,Easypaisa/JazzCash,Delivered,AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,1,600,600
+NF-0157,2026-09-26,Outside city,Peshawar,Easypaisa/JazzCash,Delivered,TARAMIRA-OIL-500-ML,Taramira Oil,Oils,500 ML,1,800,800
+NF-0324,2026-09-26,Inside city,Islamabad,Cash on delivery,Delivered,ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,2,170,340
+NF-0356,2026-09-26,Outside city,Peshawar,Bank transfer,Delivered,ALMOND-MASSAGE-OIL-60-ML,Almond Massage Oil,Oils,60 ML,2,450,900
+NF-0356,2026-09-26,Outside city,Peshawar,Bank transfer,Delivered,MIRCH-GOL-250-G,Mirch Gol,Masala and Spices,250 G,1,300,300
+NF-0117,2026-09-28,Inside city,Islamabad,Bank transfer,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,2,250,500
+NF-0152,2026-09-28,Outside city,Rawalpindi,Cash on delivery,Delivered,SOYBEAN-OIL-1-L,Soybean Oil,Oils,1 L,1,1000,1000
+NF-0183,2026-09-30,Inside city,Islamabad,Cash on delivery,Delivered,FLAX-SEED-OIL-60-ML,Flax Seed Oil,Oils,60 ML,1,250,250
+NF-0183,2026-09-30,Inside city,Islamabad,Cash on delivery,Delivered,BLACK-SEED-OIL-110-ML,Black Seed Oil,Oils,110 ML,1,800,800
+NF-0069,2026-10-01,Inside city,Islamabad,Cash on delivery,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0159,2026-10-01,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-EDIBLE-OIL-60-ML,Almond Edible Oil,Oils,60 ML,1,650,650
+NF-0337,2026-10-01,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,1,500,500
+NF-0350,2026-10-01,Inside city,Islamabad,Cash on delivery,Delivered,FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,1,600,600
+NF-0350,2026-10-01,Inside city,Islamabad,Cash on delivery,Delivered,LOUNG-250-G,Loung,Masala and Spices,250 G,1,900,900
+NF-0074,2026-10-02,Outside city,Peshawar,Easypaisa/JazzCash,Delivered,ILAICHI-BARI-250-G,ilaichi(Bari),Masala and Spices,250 G,3,1250,3750
+NF-0074,2026-10-02,Outside city,Peshawar,Easypaisa/JazzCash,Delivered,HONEY-SIDR-BERI-SMALL-BEE-950G,Honey Sidr(Beri Small bee)950g,Kitchen Must Haves,,3,5700,17100
+NF-0121,2026-10-02,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SESAME-OIL-250-ML,Sesame Oil,Oils,250 ML,2,600,1200
+NF-0121,2026-10-02,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,BASMATI-SUPER-1-KG,Basmati Super,Rice and Dry Fruits,1 KG,2,380,760
+NF-0143,2026-10-02,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,2,6000,12000
+NF-0286,2026-10-02,Inside city,Islamabad,Bank transfer,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-1-L,Olive Oil Extra Virgin (Imported),Oils,1 L,1,5600,5600
+NF-0369,2026-10-02,Inside city,Islamabad,Bank transfer,Delivered,ALMOND-MASSAGE-OIL-250-ML,Almond Massage Oil,Oils,250 ML,1,1500,1500
+NF-0369,2026-10-02,Inside city,Islamabad,Bank transfer,Delivered,SKIN-ELIXIR-FOR-DRY-SKIN-60-ML,Skin Elixir (for dry skin),Herbal Blends,60 ML,1,700,700
+NF-0376,2026-10-02,Inside city,Islamabad,Cash on delivery,Delivered,MUSTARD-OIL-1-L,Mustard Oil,Oils,1 L,3,800,2400
+NF-0376,2026-10-02,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-250-G,Almond,Rice and Dry Fruits,250 G,1,950,950
+NF-0122,2026-10-03,Inside city,Islamabad,Cash on delivery,Delivered,DESI-GHEE-1KG,Desi Ghee 1KG,Kitchen Must Haves,,2,3300,6600
+NF-0122,2026-10-03,Inside city,Islamabad,Cash on delivery,Delivered,FRESH-JAMUN-VINEGAR-250-ML,Fresh Jamun Vinegar,Herbal Blends,250 ML,1,600,600
+NF-0122,2026-10-03,Inside city,Islamabad,Cash on delivery,Delivered,BLACK-SEED-250-G,Black Seed,Seasonal Health,250 G,1,350,350
+NF-0155,2026-10-03,Outside city,Rawalpindi,Easypaisa/JazzCash,Delivered,ALMOND-MASSAGE-OIL-1-L,Almond Massage Oil,Oils,1 L,2,6000,12000
+NF-0155,2026-10-03,Outside city,Rawalpindi,Easypaisa/JazzCash,Delivered,ILAICHI-SABZ-100-G,ilaichi(Sabz),Masala and Spices,100 G,3,1430,4290
+NF-0255,2026-10-03,Inside city,Islamabad,Cash on delivery,Delivered,PINK-HIMALAYAN-SALT-1-KG,Pink Himalayan Salt,Kitchen Must Haves,1 KG,1,120,120
+NF-0255,2026-10-03,Inside city,Islamabad,Cash on delivery,Delivered,MIRCH-DHARA-250-G,Mirch Dhara,Masala and Spices,250 G,2,300,600
+NF-0267,2026-10-03,Outside city,Multan,Easypaisa/JazzCash,Delivered,MIRCH-KASHMIRI-250-G,Mirch Kashmiri,Masala and Spices,250 G,1,320,320
+NF-0267,2026-10-03,Outside city,Multan,Easypaisa/JazzCash,Delivered,CANOLA-OIL-500-ML,Canola Oil,Oils,500 ML,1,450,450
+NF-0278,2026-10-03,Outside city,Rawalpindi,Bank transfer,Delivered,CASTOR-OIL-250-ML,Castor Oil,Oils,250 ML,1,750,750
+NF-0278,2026-10-03,Outside city,Rawalpindi,Bank transfer,Delivered,ALMOND-MASSAGE-OIL-1-L,Almond Massage Oil,Oils,1 L,3,6000,18000
+NF-0397,2026-10-03,Outside city,Karachi,Easypaisa/JazzCash,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,2,1500,3000
+NF-0041,2026-10-04,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,1,6000,6000
+NF-0050,2026-10-04,Inside city,Islamabad,Bank transfer,Delivered,WILD-OLIVE-OIL-60-ML,Wild Olive Oil,Oils,60 ML,1,400,400
+NF-0128,2026-10-04,Inside city,Islamabad,Bank transfer,Delivered,BLACK-SEED-250-G,Black Seed,Seasonal Health,250 G,3,350,1050
+NF-0254,2026-10-04,Outside city,Multan,Cash on delivery,Delivered,LOUNG-INDIAN-250-G,Loung Indian,Masala and Spices,250 G,1,1200,1200
+NF-0254,2026-10-04,Outside city,Multan,Cash on delivery,Delivered,COCONUT-OIL-1-L,Coconut Oil,Oils,1 L,1,3200,3200
+NF-0328,2026-10-04,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,MIRCH-KASHMIRI-250-G,Mirch Kashmiri,Masala and Spices,250 G,1,320,320
+NF-0332,2026-10-04,Outside city,Rawalpindi,Cash on delivery,Delivered,HONEY-SIDR-BERI-LARGE-BEE-150G,Honey Sidr(Beri Large bee)150g,Kitchen Must Haves,,1,750,750
+NF-0385,2026-10-04,Inside city,Islamabad,Cash on delivery,Delivered,WILD-OLIVE-OIL-500-ML,Wild Olive Oil,Oils,500 ML,3,2800,8400
+NF-0100,2026-10-05,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,DESI-GHEE-1KG,Desi Ghee 1KG,Kitchen Must Haves,,2,3300,6600
+NF-0119,2026-10-05,Outside city,Rawalpindi,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-110-ML,Olive Oil Pomace (Imported),Oils,110 ML,1,600,600
+NF-0119,2026-10-05,Outside city,Rawalpindi,Cash on delivery,Delivered,DENTAL-POWDER-TEETH-CLEANER-60-G,Dental Powder (teeth cleaner),Herbal Blends,60 G,1,250,250
+NF-0119,2026-10-05,Outside city,Rawalpindi,Cash on delivery,Delivered,HONEY-SIDR-BERI-SMALL-BEE-450G,Honey Sidr(Beri Small bee)450g,Kitchen Must Haves,,3,2700,8100
+NF-0344,2026-10-05,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0353,2026-10-05,Outside city,Peshawar,Cash on delivery,Delivered,MIRCH-GOL-250-G,Mirch Gol,Masala and Spices,250 G,2,300,600
+NF-0353,2026-10-05,Outside city,Peshawar,Cash on delivery,Delivered,HONEY-SIDR-BERI-SMALL-BEE-150G,Honey Sidr(Beri Small bee)150g,Kitchen Must Haves,,1,900,900
+NF-0353,2026-10-05,Outside city,Peshawar,Cash on delivery,Delivered,AALU-BUKHARA-KABULI-SOUR-250-G,Aalu bukhara Kabuli(Sour),Masala and Spices,250 G,1,500,500
+NF-0005,2026-10-06,Outside city,Rawalpindi,Cash on delivery,Delivered,ALMOND-EDIBLE-OIL-110-ML,Almond Edible Oil,Oils,110 ML,1,1150,1150
+NF-0005,2026-10-06,Outside city,Rawalpindi,Cash on delivery,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0018,2026-10-06,Inside city,Islamabad,Cash on delivery,Delivered,POPPY-SEED-OIL-1-L,Poppy Seed Oil,Oils,1 L,1,6000,6000
+NF-0018,2026-10-06,Inside city,Islamabad,Cash on delivery,Delivered,BASMATI-SUPER-1-KG,Basmati Super,Rice and Dry Fruits,1 KG,2,380,760
+NF-0027,2026-10-06,Inside city,Islamabad,Cash on delivery,Delivered,ZEERA-250-G,Zeera,Masala and Spices,250 G,2,420,840
+NF-0027,2026-10-06,Inside city,Islamabad,Cash on delivery,Delivered,GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,1,500,500
+NF-0281,2026-10-06,Inside city,Islamabad,Cash on delivery,Delivered,FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,2,600,1200
+NF-0281,2026-10-06,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1,1100,1100
+NF-0250,2026-10-07,Inside city,Islamabad,Cash on delivery,Delivered,RAISINS-250-G,Raisins,Rice and Dry Fruits,250 G,1,400,400
+NF-0263,2026-10-07,Inside city,Islamabad,Bank transfer,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0263,2026-10-07,Inside city,Islamabad,Bank transfer,Delivered,FLAX-SEED-OIL-110-ML,Flax Seed Oil,Oils,110 ML,1,350,350
+NF-0290,2026-10-07,Outside city,Karachi,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-60-ML,Almond Massage Oil,Oils,60 ML,1,450,450
+NF-0330,2026-10-07,Outside city,Karachi,Bank transfer,Delivered,POPPY-SEED-OIL-250-ML,Poppy Seed Oil,Oils,250 ML,3,1500,4500
+NF-0330,2026-10-07,Outside city,Karachi,Bank transfer,Delivered,OLIVE-OIL-POMACE-IMPORTED-1-L,Olive Oil Pomace (Imported),Oils,1 L,2,4400,8800
+NF-0372,2026-10-07,Inside city,Islamabad,Bank transfer,Delivered,ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,1,2250,2250
+NF-0372,2026-10-07,Inside city,Islamabad,Bank transfer,Delivered,PINK-HIMALAYAN-SALT-1-KG,Pink Himalayan Salt,Kitchen Must Haves,1 KG,1,120,120
+NF-0248,2026-10-08,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,2,6000,12000
+NF-0248,2026-10-08,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,1,2800,2800
+NF-0248,2026-10-08,Inside city,Islamabad,Cash on delivery,Delivered,HAANDI-MASALA-250-G,Haandi Masala,Murabba and Masalas,250 G,2,500,1000
+NF-0265,2026-10-08,Inside city,Islamabad,Cash on delivery,Delivered,PISTACHIO-250-G,Pistachio,Rice and Dry Fruits,250 G,3,2500,7500
+NF-0265,2026-10-08,Inside city,Islamabad,Cash on delivery,Delivered,HONEY-SIDR-BERI-LARGE-BEE-450G,Honey Sidr(Beri Large bee)450g,Kitchen Must Haves,,1,2250,2250
+NF-0059,2026-10-09,Outside city,Karachi,Bank transfer,Delivered,CASTOR-OIL-60-ML,Castor Oil,Oils,60 ML,2,250,500
+NF-0065,2026-10-09,Outside city,Multan,Cash on delivery,Delivered,ILAICHI-BARI-INDIAN-250-G,ilaichi(Bari) Indian,Masala and Spices,250 G,2,2100,4200
+NF-0065,2026-10-09,Outside city,Multan,Cash on delivery,Delivered,FLAX-SEED-OIL-1-L,Flax Seed Oil,Oils,1 L,1,2400,2400
+NF-0065,2026-10-09,Outside city,Multan,Cash on delivery,Delivered,SOYBEAN-OIL-500-ML,Soybean Oil,Oils,500 ML,2,500,1000
+NF-0075,2026-10-09,Outside city,Rawalpindi,Bank transfer,Delivered,ALMOND-EDIBLE-OIL-110-ML,Almond Edible Oil,Oils,110 ML,1,1150,1150
+NF-0115,2026-10-09,Outside city,Multan,Cash on delivery,Delivered,WILD-OLIVE-OIL-250-ML,Wild Olive Oil,Oils,250 ML,3,1400,4200
+NF-0115,2026-10-09,Outside city,Multan,Cash on delivery,Delivered,WILD-OLIVE-OIL-1-L,Wild Olive Oil,Oils,1 L,1,5600,5600
+NF-0115,2026-10-09,Outside city,Multan,Cash on delivery,Delivered,KAALA-NAMAK-1-KG,Kaala Namak,Kitchen Must Haves,1 KG,1,160,160
+NF-0184,2026-10-09,Outside city,Rawalpindi,Cash on delivery,Delivered,TARAMIRA-OIL-1-L,Taramira Oil,Oils,1 L,3,1600,4800
+NF-0184,2026-10-09,Outside city,Rawalpindi,Cash on delivery,Delivered,ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,1,170,170
+NF-0196,2026-10-09,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-500-ML,Taramira Oil,Oils,500 ML,1,800,800
+NF-0243,2026-10-09,Outside city,Multan,Bank transfer,Delivered,BLACK-SEED-OIL-1-L,Black Seed Oil,Oils,1 L,1,6000,6000
+NF-0285,2026-10-09,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,1,400,400
+NF-0285,2026-10-09,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-1-L,Onion Seed Oil,Oils,1 L,1,24000,24000
+NF-0285,2026-10-09,Inside city,Islamabad,Cash on delivery,Delivered,WILD-OLIVE-OIL-500-ML,Wild Olive Oil,Oils,500 ML,1,2800,2800
+NF-0310,2026-10-09,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-500-ML,Onion Seed Oil,Oils,500 ML,1,12000,12000
+NF-0365,2026-10-09,Inside city,Islamabad,Bank transfer,Delivered,POPPY-SEED-OIL-60-ML,Poppy Seed Oil,Oils,60 ML,1,400,400
+NF-0365,2026-10-09,Inside city,Islamabad,Bank transfer,Delivered,MAGHAZ-KHARBUZA-250-G,Maghaz Kharbuza,Seasonal Health,250 G,1,700,700
+NF-0396,2026-10-09,Inside city,Islamabad,Bank transfer,Delivered,ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,1,2250,2250
+NF-0396,2026-10-09,Inside city,Islamabad,Bank transfer,Delivered,DENTAL-POWDER-TEETH-CLEANER-60-G,Dental Powder (teeth cleaner),Herbal Blends,60 G,1,250,250
+NF-0034,2026-10-10,Inside city,Islamabad,Bank transfer,Delivered,CANOLA-OIL-5-L,Canola Oil,Oils,5 L,1,4250,4250
+NF-0034,2026-10-10,Inside city,Islamabad,Bank transfer,Delivered,WALNUT-250-G,Walnut,Rice and Dry Fruits,250 G,1,800,800
+NF-0034,2026-10-10,Inside city,Islamabad,Bank transfer,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0154,2026-10-10,Outside city,Lahore,Easypaisa/JazzCash,Delivered,METHRAY-250-G,Methray,Masala and Spices,250 G,1,130,130
+NF-0219,2026-10-10,Inside city,Islamabad,Cash on delivery,Delivered,POPPY-SEED-OIL-250-ML,Poppy Seed Oil,Oils,250 ML,1,1500,1500
+NF-0235,2026-10-10,Inside city,Islamabad,Bank transfer,Delivered,SAALAN-KHUSHBU-MASALA-100-G,Saalan Khushbu Masala,Murabba and Masalas,100 G,1,400,400
+NF-0340,2026-10-10,Inside city,Islamabad,Cash on delivery,Delivered,WALNUT-250-G,Walnut,Rice and Dry Fruits,250 G,1,800,800
+NF-0001,2026-10-11,Inside city,Islamabad,Bank transfer,Delivered,KHASHKHASH-250-G,Khashkhash,Seasonal Health,250 G,3,400,1200
+NF-0006,2026-10-11,Outside city,Lahore,Cash on delivery,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0106,2026-10-11,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,MIRCH-KASHMIRI-250-G,Mirch Kashmiri,Masala and Spices,250 G,1,320,320
+NF-0215,2026-10-11,Inside city,Islamabad,Bank transfer,Delivered,WILD-OLIVE-OIL-500-ML,Wild Olive Oil,Oils,500 ML,2,2800,5600
+NF-0266,2026-10-11,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,LOUNG-250-G,Loung,Masala and Spices,250 G,1,900,900
+NF-0266,2026-10-11,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ILAICHI-BARI-INDIAN-250-G,ilaichi(Bari) Indian,Masala and Spices,250 G,2,2100,4200
+NF-0266,2026-10-11,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,TARAMIRA-OIL-110-ML,Taramira Oil,Oils,110 ML,1,250,250
+NF-0287,2026-10-11,Inside city,Islamabad,Cash on delivery,Delivered,MIRCH-POWDER-250-G,Mirch Powder,Masala and Spices,250 G,1,320,320
+NF-0287,2026-10-11,Inside city,Islamabad,Cash on delivery,Delivered,SUNFLOWER-SEEDS-250-G,Sunflower Seeds,Rice and Dry Fruits,250 G,1,400,400
+NF-0373,2026-10-11,Outside city,Rawalpindi,Bank transfer,Delivered,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,1,3000,3000
+NF-0400,2026-10-11,Outside city,Lahore,Easypaisa/JazzCash,Delivered,SESAME-OIL-1-L,Sesame Oil,Oils,1 L,1,2400,2400
+NF-0400,2026-10-11,Outside city,Lahore,Easypaisa/JazzCash,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,2,400,800
+NF-0400,2026-10-11,Outside city,Lahore,Easypaisa/JazzCash,Delivered,CASHEW-SALTED-250-G,Cashew(salted),Rice and Dry Fruits,250 G,2,950,1900
+NF-0083,2026-10-12,Inside city,Islamabad,Bank transfer,Delivered,REETHA-250-G,Reetha,Hair and Body Care,250 G,1,130,130
+NF-0366,2026-10-12,Inside city,Islamabad,Cash on delivery,Delivered,DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,1,250,250
+NF-0366,2026-10-12,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1,1100,1100
+NF-0370,2026-10-12,Inside city,Islamabad,Bank transfer,Delivered,HONEY-SIDR-BERI-SMALL-BEE-150G,Honey Sidr(Beri Small bee)150g,Kitchen Must Haves,,1,900,900
+NF-0370,2026-10-12,Inside city,Islamabad,Bank transfer,Delivered,ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,1,2250,2250
+NF-0370,2026-10-12,Inside city,Islamabad,Bank transfer,Delivered,HONEY-SIDR-BERI-LARGE-BEE-950G,Honey Sidr(Beri Large bee)950g,Kitchen Must Haves,,1,4700,4700
+NF-0076,2026-10-13,Inside city,Islamabad,Bank transfer,Delivered,FLAX-SEED-OIL-110-ML,Flax Seed Oil,Oils,110 ML,3,350,1050
+NF-0076,2026-10-13,Inside city,Islamabad,Bank transfer,Delivered,GULQAND-500G,Gulqand 500g,Murabba and Masalas,,1,280,280
+NF-0176,2026-10-13,Inside city,Islamabad,Cash on delivery,Cancelled,MAGHAZ-KHARBUZA-250-G,Maghaz Kharbuza,Seasonal Health,250 G,1,700,700
+NF-0252,2026-10-13,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,1,600,600
+NF-0252,2026-10-13,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,POPPY-SEED-OIL-500-ML,Poppy Seed Oil,Oils,500 ML,1,3000,3000
+NF-0283,2026-10-13,Outside city,Peshawar,Bank transfer,Delivered,ALMOND-MASSAGE-OIL-60-ML,Almond Massage Oil,Oils,60 ML,2,450,900
+NF-0012,2026-10-14,Outside city,Peshawar,Cash on delivery,Delivered,BLACK-SEED-OIL-1-L,Black Seed Oil,Oils,1 L,2,6000,12000
+NF-0012,2026-10-14,Outside city,Peshawar,Cash on delivery,Delivered,HONEY-SIDR-BERI-LARGE-BEE-150G,Honey Sidr(Beri Large bee)150g,Kitchen Must Haves,,1,750,750
+NF-0047,2026-10-14,Inside city,Islamabad,Cash on delivery,Delivered,SESAME-OIL-250-ML,Sesame Oil,Oils,250 ML,1,600,600
+NF-0197,2026-10-14,Outside city,Rawalpindi,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-500-ML,Almond Massage Oil,Oils,500 ML,2,3000,6000
+NF-0197,2026-10-14,Outside city,Rawalpindi,Cash on delivery,Delivered,WILD-OLIVE-OIL-1-L,Wild Olive Oil,Oils,1 L,1,5600,5600
+NF-0204,2026-10-14,Outside city,Multan,Cash on delivery,Delivered,FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,1,600,600
+NF-0291,2026-10-14,Inside city,Islamabad,Bank transfer,Delivered,HONEY-SIDR-BERI-SMALL-BEE-150G,Honey Sidr(Beri Small bee)150g,Kitchen Must Haves,,1,900,900
+NF-0052,2026-10-15,Inside city,Islamabad,Bank transfer,Delivered,DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,1,250,250
+NF-0071,2026-10-15,Inside city,Islamabad,Bank transfer,Delivered,AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,1,600,600
+NF-0071,2026-10-15,Inside city,Islamabad,Bank transfer,Delivered,LOUNG-250-G,Loung,Masala and Spices,250 G,1,900,900
+NF-0200,2026-10-15,Inside city,Islamabad,Bank transfer,Delivered,SESAME-OIL-500-ML,Sesame Oil,Oils,500 ML,3,1200,3600
+NF-0301,2026-10-15,Inside city,Islamabad,Cash on delivery,Delivered,SESAME-OIL-250-ML,Sesame Oil,Oils,250 ML,1,600,600
+NF-0342,2026-10-15,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ALMOND-EDIBLE-OIL-500-ML,Almond Edible Oil,Oils,500 ML,2,4500,9000
+NF-0386,2026-10-15,Inside city,Islamabad,Cash on delivery,Delivered,CHAAT-MASALA-120-G,Chaat Masala,Murabba and Masalas,120 G,2,200,400
+NF-0086,2026-10-16,Inside city,Islamabad,Cash on delivery,Delivered,TOTA-1-KG,Tota,Rice and Dry Fruits,1 KG,3,240,720
+NF-0214,2026-10-16,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,WILD-OLIVE-OIL-1-L,Wild Olive Oil,Oils,1 L,1,5600,5600
+NF-0214,2026-10-16,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SOYBEAN-OIL-500-ML,Soybean Oil,Oils,500 ML,1,500,500
+NF-0003,2026-10-17,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-500-ML,Taramira Oil,Oils,500 ML,1,800,800
+NF-0003,2026-10-17,Inside city,Islamabad,Cash on delivery,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0081,2026-10-17,Inside city,Islamabad,Bank transfer,Delivered,AJWAIN-250-G,Ajwain,Masala and Spices,250 G,1,150,150
+NF-0081,2026-10-17,Inside city,Islamabad,Bank transfer,Delivered,BLACK-SESAME-SEEDS-250-G,Black Sesame Seeds,Seasonal Health,250 G,2,250,500
+NF-0172,2026-10-17,Outside city,Lahore,Cash on delivery,Delivered,BLACK-SEED-OIL-250-ML,Black Seed Oil,Oils,250 ML,1,1500,1500
+NF-0172,2026-10-17,Outside city,Lahore,Cash on delivery,Delivered,PUMPKIN-SEEDS-250-G,Pumpkin Seeds,Rice and Dry Fruits,250 G,2,600,1200
+NF-0305,2026-10-17,Outside city,Rawalpindi,Cash on delivery,Cancelled,ONION-SEED-OIL-60-ML,Onion Seed Oil,Oils,60 ML,1,1600,1600
+NF-0362,2026-10-17,Outside city,Lahore,Cash on delivery,Delivered,COCONUT-OIL-250-ML,Coconut Oil,Oils,250 ML,1,800,800
+NF-0259,2026-10-18,Inside city,Islamabad,Bank transfer,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,1,400,400
+NF-0221,2026-10-19,Outside city,Karachi,Cash on delivery,Delivered,KALI-MIRCH-250-G,Kali Mirch,Masala and Spices,250 G,1,800,800
+NF-0225,2026-10-19,Outside city,Multan,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1,1100,1100
+NF-0284,2026-10-19,Outside city,Rawalpindi,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-1-L,Almond Massage Oil,Oils,1 L,1,6000,6000
+NF-0284,2026-10-19,Outside city,Rawalpindi,Cash on delivery,Delivered,MAGIC-MASSAGE-PAIN-RELIEF-50-ML,Magic Massage (pain relief),Herbal Blends,50 ML,2,750,1500
+NF-0317,2026-10-19,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,BESAN-1-KG,Besan,Kitchen Must Haves,1 KG,1,380,380
+NF-0317,2026-10-19,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,1,2800,2800
+NF-0039,2026-10-20,Outside city,Multan,Cash on delivery,Delivered,KABAB-CHEENI-250-G,Kabab Cheeni,Masala and Spices,250 G,1,400,400
+NF-0039,2026-10-20,Outside city,Multan,Cash on delivery,Delivered,LOUNG-250-G,Loung,Masala and Spices,250 G,2,900,1800
+NF-0039,2026-10-20,Outside city,Multan,Cash on delivery,Delivered,CASTOR-OIL-500-ML,Castor Oil,Oils,500 ML,1,1500,1500
+NF-0163,2026-10-20,Outside city,Multan,Easypaisa/JazzCash,Delivered,DAAGHI-1-KG,Daaghi,Rice and Dry Fruits,1 KG,2,340,680
+NF-0174,2026-10-20,Inside city,Islamabad,Cash on delivery,Delivered,GARAM-MASALA-SABIT-250-G,Garam Masala Sabit,Murabba and Masalas,250 G,1,650,650
+NF-0174,2026-10-20,Inside city,Islamabad,Cash on delivery,Delivered,TUKHM-E-BALANGA-250-G,Tukhm e Balanga,Seasonal Health,250 G,1,330,330
+NF-0174,2026-10-20,Inside city,Islamabad,Cash on delivery,Delivered,SESAME-OIL-60-ML,Sesame Oil,Oils,60 ML,2,250,500
+NF-0348,2026-10-20,Outside city,Rawalpindi,Cash on delivery,Delivered,MUSTARD-OIL-1-L,Mustard Oil,Oils,1 L,1,800,800
+NF-0015,2026-10-21,Inside city,Islamabad,Bank transfer,Delivered,SAFED-MIRCH-250-G,Safed Mirch,Masala and Spices,250 G,2,1250,2500
+NF-0015,2026-10-21,Inside city,Islamabad,Bank transfer,Delivered,DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,2,250,500
+NF-0166,2026-10-21,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-EDIBLE-OIL-60-ML,Almond Edible Oil,Oils,60 ML,2,650,1300
+NF-0256,2026-10-21,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,AALU-BUKHARA-KABULI-SOUR-250-G,Aalu bukhara Kabuli(Sour),Masala and Spices,250 G,1,500,500
+NF-0028,2026-10-22,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ONION-SEED-OIL-110-ML,Onion Seed Oil,Oils,110 ML,1,3000,3000
+NF-0057,2026-10-22,Inside city,Islamabad,Cash on delivery,Delivered,SAFED-MIRCH-250-G,Safed Mirch,Masala and Spices,250 G,1,1250,1250
+NF-0099,2026-10-22,Inside city,Islamabad,Bank transfer,Delivered,HAANDI-MASALA-250-G,Haandi Masala,Murabba and Masalas,250 G,1,500,500
+NF-0216,2026-10-22,Inside city,Islamabad,Cash on delivery,Delivered,COCONUT-OIL-1-L,Coconut Oil,Oils,1 L,1,3200,3200
+NF-0303,2026-10-22,Inside city,Islamabad,Cash on delivery,Delivered,WALNUT-250-G,Walnut,Rice and Dry Fruits,250 G,1,800,800
+NF-0303,2026-10-22,Inside city,Islamabad,Cash on delivery,Delivered,FRESH-JAMUN-VINEGAR-250-ML,Fresh Jamun Vinegar,Herbal Blends,250 ML,1,600,600
+NF-0308,2026-10-22,Inside city,Islamabad,Cash on delivery,Delivered,HONEY-SIDR-BERI-LARGE-BEE-450G,Honey Sidr(Beri Large bee)450g,Kitchen Must Haves,,1,2250,2250
+NF-0308,2026-10-22,Inside city,Islamabad,Cash on delivery,Delivered,POPPY-SEED-OIL-500-ML,Poppy Seed Oil,Oils,500 ML,1,3000,3000
+NF-0061,2026-10-23,Inside city,Islamabad,Bank transfer,Delivered,ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,1,2250,2250
+NF-0061,2026-10-23,Inside city,Islamabad,Bank transfer,Delivered,FIGS-IN-OLIVE-230-G,Figs in Olive,Herbal Blends,230 G,1,1750,1750
+NF-0061,2026-10-23,Inside city,Islamabad,Bank transfer,Delivered,MULTANI-MITTI-250-G,Multani Mitti,Hair and Body Care,250 G,1,50,50
+NF-0110,2026-10-23,Outside city,Lahore,Cash on delivery,Delivered,MUSTARD-OIL-1-L,Mustard Oil,Oils,1 L,1,800,800
+NF-0110,2026-10-23,Outside city,Lahore,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,3,1400,4200
+NF-0014,2026-10-25,Inside city,Islamabad,Bank transfer,Delivered,ILAICHI-BARI-250-G,ilaichi(Bari),Masala and Spices,250 G,1,1250,1250
+NF-0014,2026-10-25,Inside city,Islamabad,Bank transfer,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0066,2026-10-25,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0066,2026-10-25,Inside city,Islamabad,Cash on delivery,Delivered,POPPY-SEED-OIL-1-L,Poppy Seed Oil,Oils,1 L,1,6000,6000
+NF-0066,2026-10-25,Inside city,Islamabad,Cash on delivery,Delivered,WALNUT-250-G,Walnut,Rice and Dry Fruits,250 G,3,800,2400
+NF-0244,2026-10-25,Outside city,Rawalpindi,Bank transfer,Delivered,OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1,1100,1100
+NF-0244,2026-10-25,Outside city,Rawalpindi,Bank transfer,Delivered,MUSTARD-OIL-1-L,Mustard Oil,Oils,1 L,1,800,800
+NF-0244,2026-10-25,Outside city,Rawalpindi,Bank transfer,Delivered,ALMOND-MASSAGE-OIL-500-ML,Almond Massage Oil,Oils,500 ML,1,3000,3000
+NF-0044,2026-10-26,Inside city,Islamabad,Bank transfer,Cancelled,SESAME-OIL-250-ML,Sesame Oil,Oils,250 ML,1,600,600
+NF-0139,2026-10-26,Inside city,Islamabad,Bank transfer,Delivered,OLIVE-OIL-POMACE-IMPORTED-1-L,Olive Oil Pomace (Imported),Oils,1 L,2,4400,8800
+NF-0139,2026-10-26,Inside city,Islamabad,Bank transfer,Delivered,PHOOL-GULAB-250-G,Phool Gulab,Hair and Body Care,250 G,1,170,170
+NF-0242,2026-10-26,Inside city,Islamabad,Bank transfer,Cancelled,PISTACHIO-250-G,Pistachio,Rice and Dry Fruits,250 G,1,2500,2500
+NF-0242,2026-10-26,Inside city,Islamabad,Bank transfer,Cancelled,CASTOR-OIL-60-ML,Castor Oil,Oils,60 ML,2,250,500
+NF-0242,2026-10-26,Inside city,Islamabad,Bank transfer,Cancelled,BADYAN-KHATAYI-250-G,Badyan Khatayi,Masala and Spices,250 G,1,450,450
+NF-0315,2026-10-26,Outside city,Lahore,Cash on delivery,Delivered,SAFED-MIRCH-250-G,Safed Mirch,Masala and Spices,250 G,1,1250,1250
+NF-0359,2026-10-26,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,GURR-JAGGERY-1-KG,Gurr (Jaggery),Kitchen Must Haves,1 KG,3,360,1080
+NF-0374,2026-10-26,Inside city,Islamabad,Bank transfer,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,2,400,800
+NF-0198,2026-10-27,Outside city,Lahore,Cash on delivery,Delivered,MAGHAZ-KADDU-250-G,Maghaz Kaddu,Seasonal Health,250 G,1,600,600
+NF-0198,2026-10-27,Outside city,Lahore,Cash on delivery,Delivered,POPPY-SEED-OIL-1-L,Poppy Seed Oil,Oils,1 L,1,6000,6000
+NF-0241,2026-10-27,Inside city,Islamabad,Cash on delivery,Delivered,ANAAR-DAANA-KHATTA-250-G,Anaar Daana (Khatta),Masala and Spices,250 G,1,800,800
+NF-0241,2026-10-27,Inside city,Islamabad,Cash on delivery,Delivered,FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,1,600,600
+NF-0241,2026-10-27,Inside city,Islamabad,Cash on delivery,Delivered,HONEY-SIDR-BERI-LARGE-BEE-950G,Honey Sidr(Beri Large bee)950g,Kitchen Must Haves,,1,4700,4700
+NF-0352,2026-10-27,Inside city,Islamabad,Bank transfer,Delivered,CANOLA-OIL-500-ML,Canola Oil,Oils,500 ML,1,450,450
+NF-0390,2026-10-27,Inside city,Islamabad,Bank transfer,Delivered,KALI-MIRCH-250-G,Kali Mirch,Masala and Spices,250 G,2,800,1600
+NF-0390,2026-10-27,Inside city,Islamabad,Bank transfer,Delivered,POPPY-SEED-OIL-500-ML,Poppy Seed Oil,Oils,500 ML,1,3000,3000
+NF-0025,2026-10-28,Outside city,Multan,Easypaisa/JazzCash,Delivered,CANOLA-OIL-1-L,Canola Oil,Oils,1 L,1,850,850
+NF-0112,2026-10-28,Inside city,Islamabad,Cash on delivery,Delivered,BLACK-SEED-OIL-250-ML,Black Seed Oil,Oils,250 ML,2,1500,3000
+NF-0120,2026-10-28,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ALMOND-EDIBLE-OIL-1-L,Almond Edible Oil,Oils,1 L,1,9000,9000
+NF-0384,2026-10-28,Outside city,Karachi,Easypaisa/JazzCash,Delivered,KALI-MIRCH-250-G,Kali Mirch,Masala and Spices,250 G,1,800,800
+NF-0384,2026-10-28,Outside city,Karachi,Easypaisa/JazzCash,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0384,2026-10-28,Outside city,Karachi,Easypaisa/JazzCash,Delivered,WILD-OLIVE-OIL-500-ML,Wild Olive Oil,Oils,500 ML,1,2800,2800
+NF-0019,2026-10-29,Inside city,Islamabad,Cash on delivery,Delivered,POPPY-SEED-OIL-1-L,Poppy Seed Oil,Oils,1 L,2,6000,12000
+NF-0091,2026-10-29,Inside city,Islamabad,Bank transfer,Delivered,TEZZ-PATTA-250-G,Tezz Patta,Masala and Spices,250 G,2,320,640
+NF-0091,2026-10-29,Inside city,Islamabad,Bank transfer,Delivered,BESAN-1-KG,Besan,Kitchen Must Haves,1 KG,2,380,760
+NF-0171,2026-10-29,Outside city,Multan,Bank transfer,Delivered,MULTI-GRAIN-AATA-1-KG,Multi Grain AATA,Kitchen Must Haves,1 KG,1,400,400
+NF-0171,2026-10-29,Outside city,Multan,Bank transfer,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0171,2026-10-29,Outside city,Multan,Bank transfer,Delivered,DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,1,250,250
+NF-0271,2026-10-30,Inside city,Islamabad,Cash on delivery,Delivered,MISRI-250-G,Misri,Masala and Spices,250 G,1,150,150
+NF-0379,2026-10-30,Inside city,Islamabad,Cash on delivery,Delivered,HAAZMA-PHAKKI-DIGESTIVE-70-G,Haazma phakki (digestive),Herbal Blends,70 G,2,250,500
+NF-0023,2026-10-31,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0023,2026-10-31,Inside city,Islamabad,Cash on delivery,Delivered,KALI-MIRCH-250-G,Kali Mirch,Masala and Spices,250 G,1,800,800
+NF-0026,2026-11-01,Inside city,Islamabad,Cash on delivery,Delivered,CANOLA-OIL-500-ML,Canola Oil,Oils,500 ML,1,450,450
+NF-0045,2026-11-01,Inside city,Islamabad,Cash on delivery,Delivered,ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,1,170,170
+NF-0058,2026-11-01,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,1,170,170
+NF-0185,2026-11-01,Inside city,Islamabad,Bank transfer,Delivered,WILD-OLIVE-OIL-250-ML,Wild Olive Oil,Oils,250 ML,1,1400,1400
+NF-0201,2026-11-01,Inside city,Islamabad,Bank transfer,Delivered,ALMOND-MASSAGE-OIL-500-ML,Almond Massage Oil,Oils,500 ML,1,3000,3000
+NF-0201,2026-11-01,Inside city,Islamabad,Bank transfer,Delivered,CANOLA-OIL-1-L,Canola Oil,Oils,1 L,1,850,850
+NF-0201,2026-11-01,Inside city,Islamabad,Bank transfer,Delivered,MAGIC-MASSAGE-PAIN-RELIEF-50-ML,Magic Massage (pain relief),Herbal Blends,50 ML,3,750,2250
+NF-0228,2026-11-01,Inside city,Islamabad,Cash on delivery,Delivered,WILD-OLIVE-OIL-1-L,Wild Olive Oil,Oils,1 L,1,5600,5600
+NF-0228,2026-11-01,Inside city,Islamabad,Cash on delivery,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0299,2026-11-01,Outside city,Multan,Easypaisa/JazzCash,Delivered,FIGS-IN-OLIVE-230-G,Figs in Olive,Herbal Blends,230 G,1,1750,1750
+NF-0360,2026-11-01,Inside city,Islamabad,Bank transfer,Delivered,SESAME-OIL-60-ML,Sesame Oil,Oils,60 ML,1,250,250
+NF-0381,2026-11-01,Inside city,Islamabad,Cash on delivery,Delivered,SESAME-OIL-60-ML,Sesame Oil,Oils,60 ML,1,250,250
+NF-0381,2026-11-01,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-110-ML,Taramira Oil,Oils,110 ML,1,250,250
+NF-0381,2026-11-01,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-250-ML,Almond Massage Oil,Oils,250 ML,1,1500,1500
+NF-0389,2026-11-01,Outside city,Lahore,Cash on delivery,Delivered,SOYBEAN-OIL-5-L,Soybean Oil,Oils,5 L,1,4800,4800
+NF-0391,2026-11-01,Inside city,Islamabad,Bank transfer,Delivered,POPPY-SEED-OIL-250-ML,Poppy Seed Oil,Oils,250 ML,1,1500,1500
+NF-0391,2026-11-01,Inside city,Islamabad,Bank transfer,Delivered,SESAME-OIL-60-ML,Sesame Oil,Oils,60 ML,1,250,250
+NF-0391,2026-11-01,Inside city,Islamabad,Bank transfer,Delivered,DESI-GHEE-700G,Desi Ghee 700G,Kitchen Must Haves,,2,2400,4800
+NF-0105,2026-11-02,Outside city,Rawalpindi,Cash on delivery,Delivered,WALNUT-250-G,Walnut,Rice and Dry Fruits,250 G,1,800,800
+NF-0105,2026-11-02,Outside city,Rawalpindi,Cash on delivery,Delivered,MAGHAZ-KADDU-250-G,Maghaz Kaddu,Seasonal Health,250 G,1,600,600
+NF-0105,2026-11-02,Outside city,Rawalpindi,Cash on delivery,Delivered,ZARSHAK-100-G,Zarshak,Hair and Body Care,100 G,2,300,600
+NF-0137,2026-11-02,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,PINK-HIMALAYAN-SALT-1-KG,Pink Himalayan Salt,Kitchen Must Haves,1 KG,2,120,240
+NF-0222,2026-11-02,Outside city,Rawalpindi,Cash on delivery,Cancelled,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,1,3000,3000
+NF-0300,2026-11-02,Inside city,Islamabad,Bank transfer,Delivered,SESAME-OIL-1-L,Sesame Oil,Oils,1 L,2,2400,4800
+NF-0300,2026-11-02,Inside city,Islamabad,Bank transfer,Delivered,FRESH-JAMUN-VINEGAR-250-ML,Fresh Jamun Vinegar,Herbal Blends,250 ML,1,600,600
+NF-0307,2026-11-02,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,1,400,400
+NF-0209,2026-11-03,Inside city,Islamabad,Bank transfer,Delivered,CASTOR-OIL-60-ML,Castor Oil,Oils,60 ML,1,250,250
+NF-0217,2026-11-03,Inside city,Islamabad,Cash on delivery,Delivered,DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,2,250,500
+NF-0335,2026-11-03,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-500-ML,Olive Oil Pomace (Imported),Oils,500 ML,1,2200,2200
+NF-0101,2026-11-04,Outside city,Multan,Cash on delivery,Delivered,DESI-GHEE-700G,Desi Ghee 700G,Kitchen Must Haves,,2,2400,4800
+NF-0218,2026-11-04,Inside city,Islamabad,Cash on delivery,Delivered,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,1,3000,3000
+NF-0218,2026-11-04,Inside city,Islamabad,Cash on delivery,Delivered,DESI-GHEE-1KG,Desi Ghee 1KG,Kitchen Must Haves,,1,3300,3300
+NF-0273,2026-11-04,Inside city,Islamabad,Bank transfer,Returned,CANOLA-OIL-1-L,Canola Oil,Oils,1 L,1,850,850
+NF-0273,2026-11-04,Inside city,Islamabad,Bank transfer,Returned,MULTI-GRAIN-AATA-1-KG,Multi Grain AATA,Kitchen Must Haves,1 KG,1,400,400
+NF-0273,2026-11-04,Inside city,Islamabad,Bank transfer,Returned,TARAMIRA-OIL-500-ML,Taramira Oil,Oils,500 ML,1,800,800
+NF-0319,2026-11-04,Inside city,Islamabad,Cash on delivery,Delivered,SOYBEAN-OIL-500-ML,Soybean Oil,Oils,500 ML,1,500,500
+NF-0367,2026-11-04,Outside city,Karachi,Bank transfer,Delivered,LOUNG-250-G,Loung,Masala and Spices,250 G,3,900,2700
+NF-0368,2026-11-04,Inside city,Islamabad,Bank transfer,Delivered,BASMATI-SUPER-1-KG,Basmati Super,Rice and Dry Fruits,1 KG,3,380,1140
+NF-0368,2026-11-04,Inside city,Islamabad,Bank transfer,Delivered,MAGIC-MASSAGE-PAIN-RELIEF-50-ML,Magic Massage (pain relief),Herbal Blends,50 ML,1,750,750
+NF-0368,2026-11-04,Inside city,Islamabad,Bank transfer,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,1,2800,2800
+NF-0203,2026-11-05,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-1-L,Onion Seed Oil,Oils,1 L,1,24000,24000
+NF-0306,2026-11-05,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0306,2026-11-05,Inside city,Islamabad,Cash on delivery,Delivered,COCONUT-OIL-JAR-180-G,Coconut Oil Jar,Oils,180 G,2,600,1200
+NF-0306,2026-11-05,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-500-ML,Onion Seed Oil,Oils,500 ML,1,12000,12000
+NF-0054,2026-11-06,Outside city,Peshawar,Cash on delivery,Delivered,FLAX-SEED-OIL-110-ML,Flax Seed Oil,Oils,110 ML,2,350,700
+NF-0296,2026-11-06,Outside city,Peshawar,Cash on delivery,Delivered,AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,1,600,600
+NF-0309,2026-11-06,Inside city,Islamabad,Bank transfer,Delivered,GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,1,500,500
+NF-0309,2026-11-06,Inside city,Islamabad,Bank transfer,Delivered,PINK-HIMALAYAN-SALT-1-KG,Pink Himalayan Salt,Kitchen Must Haves,1 KG,1,120,120
+NF-0309,2026-11-06,Inside city,Islamabad,Bank transfer,Delivered,ONION-SEED-OIL-500-ML,Onion Seed Oil,Oils,500 ML,1,12000,12000
+NF-0378,2026-11-06,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-EDIBLE-OIL-60-ML,Almond Edible Oil,Oils,60 ML,1,650,650
+NF-0378,2026-11-06,Inside city,Islamabad,Cash on delivery,Delivered,GURR-JAGGERY-1-KG,Gurr (Jaggery),Kitchen Must Haves,1 KG,1,360,360
+NF-0013,2026-11-07,Inside city,Islamabad,Bank transfer,Delivered,ONION-SEED-OIL-500-ML,Onion Seed Oil,Oils,500 ML,1,12000,12000
+NF-0247,2026-11-07,Outside city,Peshawar,Cash on delivery,Delivered,GOND-KATEERA-250-G,Gond Kateera,Seasonal Health,250 G,2,500,1000
+NF-0247,2026-11-07,Outside city,Peshawar,Cash on delivery,Delivered,KAALA-NAMAK-1-KG,Kaala Namak,Kitchen Must Haves,1 KG,1,160,160
+NF-0247,2026-11-07,Outside city,Peshawar,Cash on delivery,Delivered,DESI-GHEE-500G,Desi Ghee 500G,Kitchen Must Haves,,2,1700,3400
+NF-0046,2026-11-08,Inside city,Islamabad,Cash on delivery,Delivered,GARAM-MASALA-SABIT-250-G,Garam Masala Sabit,Murabba and Masalas,250 G,1,650,650
+NF-0124,2026-11-08,Inside city,Islamabad,Cash on delivery,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,2,250,500
+NF-0125,2026-11-08,Outside city,Lahore,Bank transfer,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0125,2026-11-08,Outside city,Lahore,Bank transfer,Delivered,BLACK-SEED-OIL-1-L,Black Seed Oil,Oils,1 L,1,6000,6000
+NF-0131,2026-11-08,Outside city,Lahore,Easypaisa/JazzCash,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,1,2800,2800
+NF-0131,2026-11-08,Outside city,Lahore,Easypaisa/JazzCash,Delivered,CASTOR-OIL-250-ML,Castor Oil,Oils,250 ML,1,750,750
+NF-0148,2026-11-08,Inside city,Islamabad,Cash on delivery,Delivered,CANOLA-OIL-1-L,Canola Oil,Oils,1 L,1,850,850
+NF-0158,2026-11-08,Inside city,Islamabad,Cash on delivery,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0232,2026-11-08,Inside city,Islamabad,Cash on delivery,Delivered,FLAX-SEED-OIL-1-L,Flax Seed Oil,Oils,1 L,3,2400,7200
+NF-0232,2026-11-08,Inside city,Islamabad,Cash on delivery,Delivered,DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,3,250,750
+NF-0234,2026-11-08,Inside city,Islamabad,Cash on delivery,Delivered,GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,1,500,500
+NF-0298,2026-11-08,Inside city,Islamabad,Bank transfer,Delivered,ONION-SEED-OIL-60-ML,Onion Seed Oil,Oils,60 ML,1,1600,1600
+NF-0298,2026-11-08,Inside city,Islamabad,Bank transfer,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,1,6000,6000
+NF-0338,2026-11-08,Outside city,Peshawar,Easypaisa/JazzCash,Delivered,ALMOND-250-G,Almond,Rice and Dry Fruits,250 G,1,950,950
+NF-0347,2026-11-08,Inside city,Islamabad,Bank transfer,Delivered,FLAX-SEED-OIL-110-ML,Flax Seed Oil,Oils,110 ML,2,350,700
+NF-0347,2026-11-08,Inside city,Islamabad,Bank transfer,Delivered,SESAME-SEEDS-250-G,Sesame Seeds,Seasonal Health,250 G,1,200,200
+NF-0118,2026-11-09,Inside city,Islamabad,Bank transfer,Delivered,TEZZ-PATTA-250-G,Tezz Patta,Masala and Spices,250 G,1,320,320
+NF-0135,2026-11-09,Outside city,Lahore,Cash on delivery,Delivered,BLACK-SEED-OIL-500-ML,Black Seed Oil,Oils,500 ML,1,3000,3000
+NF-0135,2026-11-09,Outside city,Lahore,Cash on delivery,Delivered,ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,1,2250,2250
+NF-0140,2026-11-09,Inside city,Islamabad,Cash on delivery,Delivered,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,2,3000,6000
+NF-0168,2026-11-09,Inside city,Islamabad,Cash on delivery,Delivered,AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,3,600,1800
+NF-0168,2026-11-09,Inside city,Islamabad,Cash on delivery,Delivered,TEZZ-PATTA-250-G,Tezz Patta,Masala and Spices,250 G,2,320,640
+NF-0168,2026-11-09,Inside city,Islamabad,Cash on delivery,Delivered,TOTA-1-KG,Tota,Rice and Dry Fruits,1 KG,2,240,480
+NF-0331,2026-11-09,Inside city,Islamabad,Bank transfer,Delivered,AJWAIN-250-G,Ajwain,Masala and Spices,250 G,3,150,450
+NF-0334,2026-11-09,Outside city,Lahore,Easypaisa/JazzCash,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,1,400,400
+NF-0022,2026-11-10,Outside city,Lahore,Cash on delivery,Delivered,ONION-SEED-OIL-500-ML,Onion Seed Oil,Oils,500 ML,1,12000,12000
+NF-0022,2026-11-10,Outside city,Lahore,Cash on delivery,Delivered,GURR-JAGGERY-1-KG,Gurr (Jaggery),Kitchen Must Haves,1 KG,1,360,360
+NF-0022,2026-11-10,Outside city,Lahore,Cash on delivery,Delivered,SUNFLOWER-SEEDS-250-G,Sunflower Seeds,Rice and Dry Fruits,250 G,1,400,400
+NF-0067,2026-11-10,Outside city,Karachi,Bank transfer,Delivered,PINK-HIMALAYAN-SALT-1-KG,Pink Himalayan Salt,Kitchen Must Haves,1 KG,1,120,120
+NF-0067,2026-11-10,Outside city,Karachi,Bank transfer,Delivered,DESI-GHEE-500G,Desi Ghee 500G,Kitchen Must Haves,,1,1700,1700
+NF-0067,2026-11-10,Outside city,Karachi,Bank transfer,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,1,6000,6000
+NF-0150,2026-11-10,Inside city,Islamabad,Cash on delivery,Delivered,ONION-SEED-OIL-60-ML,Onion Seed Oil,Oils,60 ML,1,1600,1600
+NF-0064,2026-11-11,Inside city,Islamabad,Cash on delivery,Delivered,DESI-GHEE-700G,Desi Ghee 700G,Kitchen Must Haves,,2,2400,4800
+NF-0064,2026-11-11,Inside city,Islamabad,Cash on delivery,Delivered,ANAAR-DAANA-KHATTA-250-G,Anaar Daana (Khatta),Masala and Spices,250 G,1,800,800
+NF-0087,2026-11-11,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,HONEY-SIDR-BERI-SMALL-BEE-150G,Honey Sidr(Beri Small bee)150g,Kitchen Must Haves,,1,900,900
+NF-0096,2026-11-11,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,1,170,170
+NF-0156,2026-11-11,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,1,500,500
+NF-0156,2026-11-11,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,CASTOR-OIL-250-ML,Castor Oil,Oils,250 ML,1,750,750
+NF-0156,2026-11-11,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SOUNF-250-G,Sounf,Masala and Spices,250 G,3,200,600
+NF-0274,2026-11-11,Inside city,Islamabad,Cash on delivery,Delivered,KABAB-CHEENI-250-G,Kabab Cheeni,Masala and Spices,250 G,1,400,400
+NF-0274,2026-11-11,Inside city,Islamabad,Cash on delivery,Delivered,GOLDEN-RAISINS-MUNAKKA-250-G,Golden Raisins(Munakka),Rice and Dry Fruits,250 G,1,350,350
+NF-0274,2026-11-11,Inside city,Islamabad,Cash on delivery,Delivered,BLACK-SEED-250-G,Black Seed,Seasonal Health,250 G,2,350,700
+NF-0280,2026-11-11,Outside city,Multan,Cash on delivery,Delivered,JAIFAL-250-G,Jaifal,Masala and Spices,250 G,1,600,600
+NF-0346,2026-11-11,Inside city,Islamabad,Cash on delivery,Delivered,ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,1,170,170
+NF-0346,2026-11-11,Inside city,Islamabad,Cash on delivery,Delivered,JAIFAL-250-G,Jaifal,Masala and Spices,250 G,3,600,1800
+NF-0346,2026-11-11,Inside city,Islamabad,Cash on delivery,Delivered,SUNFLOWER-SEEDS-250-G,Sunflower Seeds,Rice and Dry Fruits,250 G,1,400,400
+NF-0048,2026-11-12,Inside city,Islamabad,Bank transfer,Delivered,HEENG-10-G,Heeng,Masala and Spices,10 G,3,130,390
+NF-0199,2026-11-12,Inside city,Islamabad,Cash on delivery,Delivered,METHRAY-250-G,Methray,Masala and Spices,250 G,1,130,130
+NF-0239,2026-11-12,Outside city,Multan,Bank transfer,Delivered,FLAX-SEED-250-G,Flax Seed,Seasonal Health,250 G,1,150,150
+NF-0239,2026-11-12,Outside city,Multan,Bank transfer,Delivered,ALMOND-MASSAGE-OIL-250-ML,Almond Massage Oil,Oils,250 ML,1,1500,1500
+NF-0329,2026-11-12,Outside city,Multan,Bank transfer,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0329,2026-11-12,Outside city,Multan,Bank transfer,Delivered,COCONUT-OIL-250-ML,Coconut Oil,Oils,250 ML,1,800,800
+NF-0357,2026-11-12,Outside city,Multan,Cash on delivery,Delivered,MIRCH-POWDER-250-G,Mirch Powder,Masala and Spices,250 G,1,320,320
+NF-0383,2026-11-12,Inside city,Islamabad,Bank transfer,Delivered,FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,1,600,600
+NF-0049,2026-11-13,Outside city,Multan,Cash on delivery,Cancelled,DESI-GHEE-1KG,Desi Ghee 1KG,Kitchen Must Haves,,1,3300,3300
+NF-0113,2026-11-13,Outside city,Lahore,Cash on delivery,Delivered,SESAME-OIL-1-L,Sesame Oil,Oils,1 L,1,2400,2400
+NF-0144,2026-11-13,Inside city,Islamabad,Cash on delivery,Delivered,AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,1,600,600
+NF-0151,2026-11-13,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ISPAGHOL-CHILKA-250-G,Ispaghol Chilka,Seasonal Health,250 G,1,1050,1050
+NF-0240,2026-11-13,Outside city,Lahore,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-60-ML,Olive Oil Extra Virgin (Imported),Oils,60 ML,1,400,400
+NF-0103,2026-11-14,Inside city,Islamabad,Cash on delivery,Cancelled,COCONUT-OIL-1-L,Coconut Oil,Oils,1 L,1,3200,3200
+NF-0130,2026-11-14,Outside city,Rawalpindi,Cash on delivery,Delivered,BLACK-SESAME-SEEDS-250-G,Black Sesame Seeds,Seasonal Health,250 G,1,250,250
+NF-0130,2026-11-14,Outside city,Rawalpindi,Cash on delivery,Delivered,BESAN-1-KG,Besan,Kitchen Must Haves,1 KG,1,380,380
+NF-0130,2026-11-14,Outside city,Rawalpindi,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0153,2026-11-14,Inside city,Islamabad,Bank transfer,Delivered,SAFED-MIRCH-250-G,Safed Mirch,Masala and Spices,250 G,3,1250,3750
+NF-0153,2026-11-14,Inside city,Islamabad,Bank transfer,Delivered,HALDI-250-G,Haldi,Masala and Spices,250 G,3,320,960
+NF-0224,2026-11-14,Outside city,Karachi,Cash on delivery,Delivered,MULTI-GRAIN-AATA-1-KG,Multi Grain AATA,Kitchen Must Haves,1 KG,1,400,400
+NF-0224,2026-11-14,Outside city,Karachi,Cash on delivery,Delivered,RAI-DANA-250-G,Rai Dana,Masala and Spices,250 G,1,500,500
+NF-0364,2026-11-14,Outside city,Karachi,Cash on delivery,Delivered,SHIKA-KAI-250-G,Shika kai,Hair and Body Care,250 G,1,200,200
+NF-0375,2026-11-14,Inside city,Islamabad,Bank transfer,Delivered,SOYBEAN-OIL-500-ML,Soybean Oil,Oils,500 ML,1,500,500
+NF-0375,2026-11-14,Inside city,Islamabad,Bank transfer,Delivered,POPPY-SEED-OIL-60-ML,Poppy Seed Oil,Oils,60 ML,1,400,400
+NF-0011,2026-11-15,Outside city,Karachi,Cash on delivery,Delivered,GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,1,500,500
+NF-0011,2026-11-15,Outside city,Karachi,Cash on delivery,Delivered,MEETHA-SODA-250-G,Meetha Soda,Masala and Spices,250 G,1,50,50
+NF-0031,2026-11-15,Outside city,Lahore,Cash on delivery,Delivered,HAIR-ELIXIR-HAIRFALL-CONTROL-100-ML,Hair Elixir (hairfall control),Herbal Blends,100 ML,1,1000,1000
+NF-0040,2026-11-15,Inside city,Islamabad,Cash on delivery,Delivered,PUMPKIN-SEEDS-250-G,Pumpkin Seeds,Rice and Dry Fruits,250 G,1,600,600
+NF-0042,2026-11-15,Outside city,Multan,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-500-ML,Olive Oil Pomace (Imported),Oils,500 ML,3,2200,6600
+NF-0042,2026-11-15,Outside city,Multan,Cash on delivery,Delivered,ILAICHI-SABZ-100-G,ilaichi(Sabz),Masala and Spices,100 G,1,1430,1430
+NF-0042,2026-11-15,Outside city,Multan,Cash on delivery,Delivered,BLACK-SEED-OIL-110-ML,Black Seed Oil,Oils,110 ML,1,800,800
+NF-0084,2026-11-15,Outside city,Rawalpindi,Cash on delivery,Delivered,BLACK-SEED-OIL-60-ML,Black Seed Oil,Oils,60 ML,1,500,500
+NF-0084,2026-11-15,Outside city,Rawalpindi,Cash on delivery,Delivered,DHANIA-SAABIT-250-G,Dhania Saabit,Masala and Spices,250 G,3,210,630
+NF-0138,2026-11-15,Inside city,Islamabad,Bank transfer,Delivered,BLACK-SEED-OIL-500-ML,Black Seed Oil,Oils,500 ML,1,3000,3000
+NF-0160,2026-11-15,Outside city,Lahore,Cash on delivery,Delivered,DESI-GHEE-700G,Desi Ghee 700G,Kitchen Must Haves,,2,2400,4800
+NF-0160,2026-11-15,Outside city,Lahore,Cash on delivery,Delivered,SESAME-OIL-110-ML,Sesame Oil,Oils,110 ML,1,350,350
+NF-0192,2026-11-15,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,2,2250,4500
+NF-0210,2026-11-15,Inside city,Islamabad,Cash on delivery,Cancelled,PUMPKIN-SEEDS-250-G,Pumpkin Seeds,Rice and Dry Fruits,250 G,1,600,600
+NF-0210,2026-11-15,Inside city,Islamabad,Cash on delivery,Cancelled,OLIVE-OIL-POMACE-IMPORTED-110-ML,Olive Oil Pomace (Imported),Oils,110 ML,1,600,600
+NF-0277,2026-11-15,Outside city,Peshawar,Easypaisa/JazzCash,Delivered,POPPY-SEED-OIL-250-ML,Poppy Seed Oil,Oils,250 ML,1,1500,1500
+NF-0277,2026-11-15,Outside city,Peshawar,Easypaisa/JazzCash,Delivered,CANOLA-OIL-1-L,Canola Oil,Oils,1 L,1,850,850
+NF-0295,2026-11-15,Outside city,Rawalpindi,Cash on delivery,Delivered,HAANDI-MASALA-250-G,Haandi Masala,Murabba and Masalas,250 G,1,500,500
+NF-0345,2026-11-15,Outside city,Multan,Easypaisa/JazzCash,Delivered,ONION-SEED-OIL-1-L,Onion Seed Oil,Oils,1 L,1,24000,24000
+NF-0345,2026-11-15,Outside city,Multan,Easypaisa/JazzCash,Delivered,COCONUT-OIL-250-ML,Coconut Oil,Oils,250 ML,3,800,2400
+NF-0345,2026-11-15,Outside city,Multan,Easypaisa/JazzCash,Delivered,CASTOR-OIL-250-ML,Castor Oil,Oils,250 ML,2,750,1500
+NF-0072,2026-11-16,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,DAAR-CHEENI-SALON-250-G,Daar Cheeni (Salon),Masala and Spices,250 G,1,600,600
+NF-0072,2026-11-16,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,HONEY-SIDR-BERI-SMALL-BEE-950G,Honey Sidr(Beri Small bee)950g,Kitchen Must Haves,,2,5700,11400
+NF-0080,2026-11-16,Outside city,Karachi,Bank transfer,Delivered,HONEY-SIDR-BERI-LARGE-BEE-150G,Honey Sidr(Beri Large bee)150g,Kitchen Must Haves,,3,750,2250
+NF-0093,2026-11-16,Outside city,Peshawar,Bank transfer,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,2,6000,12000
+NF-0258,2026-11-16,Inside city,Islamabad,Cash on delivery,Delivered,CASTOR-OIL-500-ML,Castor Oil,Oils,500 ML,1,1500,1500
+NF-0258,2026-11-16,Inside city,Islamabad,Cash on delivery,Delivered,AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,1,600,600
+NF-0073,2026-11-17,Inside city,Islamabad,Cash on delivery,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,2,250,500
+NF-0073,2026-11-17,Inside city,Islamabad,Cash on delivery,Delivered,RAISINS-250-G,Raisins,Rice and Dry Fruits,250 G,1,400,400
+NF-0126,2026-11-17,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,FLAX-SEED-OIL-1-L,Flax Seed Oil,Oils,1 L,1,2400,2400
+NF-0146,2026-11-17,Inside city,Islamabad,Bank transfer,Delivered,COCONUT-OIL-JAR-180-G,Coconut Oil Jar,Oils,180 G,1,600,600
+NF-0146,2026-11-17,Inside city,Islamabad,Bank transfer,Delivered,LOUNG-INDIAN-250-G,Loung Indian,Masala and Spices,250 G,1,1200,1200
+NF-0146,2026-11-17,Inside city,Islamabad,Bank transfer,Delivered,JALVATRI-250-G,Jalvatri,Masala and Spices,250 G,1,2500,2500
+NF-0149,2026-11-17,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,HONEY-SIDR-BERI-SMALL-BEE-150G,Honey Sidr(Beri Small bee)150g,Kitchen Must Haves,,1,900,900
+NF-0165,2026-11-17,Inside city,Islamabad,Bank transfer,Delivered,CHAAT-MASALA-120-G,Chaat Masala,Murabba and Masalas,120 G,1,200,200
+NF-0165,2026-11-17,Inside city,Islamabad,Bank transfer,Delivered,PUMPKIN-SEEDS-250-G,Pumpkin Seeds,Rice and Dry Fruits,250 G,1,600,600
+NF-0177,2026-11-17,Inside city,Islamabad,Cash on delivery,Delivered,MAGHAZ-KADDU-250-G,Maghaz Kaddu,Seasonal Health,250 G,1,600,600
+NF-0205,2026-11-17,Outside city,Multan,Bank transfer,Delivered,MAGHAZ-KADDU-250-G,Maghaz Kaddu,Seasonal Health,250 G,3,600,1800
+NF-0205,2026-11-17,Outside city,Multan,Bank transfer,Delivered,KAALA-NAMAK-1-KG,Kaala Namak,Kitchen Must Haves,1 KG,1,160,160
+NF-0223,2026-11-17,Inside city,Islamabad,Cash on delivery,Returned,FLAX-SEED-OIL-110-ML,Flax Seed Oil,Oils,110 ML,1,350,350
+NF-0223,2026-11-17,Inside city,Islamabad,Cash on delivery,Returned,ISPAGHOL-CHILKA-250-G,Ispaghol Chilka,Seasonal Health,250 G,2,1050,2100
+NF-0339,2026-11-17,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,AJWAIN-250-G,Ajwain,Masala and Spices,250 G,1,150,150
+NF-0092,2026-11-18,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,1,400,400
+NF-0092,2026-11-18,Inside city,Islamabad,Cash on delivery,Delivered,AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,1,600,600
+NF-0092,2026-11-18,Inside city,Islamabad,Cash on delivery,Delivered,SESAME-OIL-110-ML,Sesame Oil,Oils,110 ML,1,350,350
+NF-0162,2026-11-18,Inside city,Islamabad,Bank transfer,Delivered,PUMPKIN-SEEDS-250-G,Pumpkin Seeds,Rice and Dry Fruits,250 G,1,600,600
+NF-0162,2026-11-18,Inside city,Islamabad,Bank transfer,Delivered,ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,1,6000,6000
+NF-0182,2026-11-18,Outside city,Peshawar,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-500-ML,Almond Massage Oil,Oils,500 ML,1,3000,3000
+NF-0182,2026-11-18,Outside city,Peshawar,Cash on delivery,Delivered,ALMOND-EDIBLE-OIL-110-ML,Almond Edible Oil,Oils,110 ML,1,1150,1150
+NF-0182,2026-11-18,Outside city,Peshawar,Cash on delivery,Delivered,ONION-SEED-OIL-1-L,Onion Seed Oil,Oils,1 L,2,24000,48000
+NF-0220,2026-11-18,Inside city,Islamabad,Cash on delivery,Delivered,COCONUT-OIL-JAR-180-G,Coconut Oil Jar,Oils,180 G,2,600,1200
+NF-0220,2026-11-18,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-500-ML,Olive Oil Pomace (Imported),Oils,500 ML,3,2200,6600
+NF-0325,2026-11-18,Inside city,Islamabad,Cash on delivery,Delivered,MAGHAZ-KHARBUZA-250-G,Maghaz Kharbuza,Seasonal Health,250 G,2,700,1400
+NF-0387,2026-11-18,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,WILD-OLIVE-OIL-1-L,Wild Olive Oil,Oils,1 L,1,5600,5600
+NF-0387,2026-11-18,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0016,2026-11-19,Inside city,Islamabad,Bank transfer,Delivered,ALMOND-250-G,Almond,Rice and Dry Fruits,250 G,1,950,950
+NF-0055,2026-11-19,Outside city,Karachi,Cash on delivery,Cancelled,HAIR-ELIXIR-HAIRFALL-CONTROL-100-ML,Hair Elixir (hairfall control),Herbal Blends,100 ML,1,1000,1000
+NF-0055,2026-11-19,Outside city,Karachi,Cash on delivery,Cancelled,ALMOND-EDIBLE-OIL-60-ML,Almond Edible Oil,Oils,60 ML,1,650,650
+NF-0055,2026-11-19,Outside city,Karachi,Cash on delivery,Cancelled,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,1,3000,3000
+NF-0089,2026-11-19,Inside city,Islamabad,Cash on delivery,Delivered,ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,1,170,170
+NF-0089,2026-11-19,Inside city,Islamabad,Cash on delivery,Delivered,JALVATRI-250-G,Jalvatri,Masala and Spices,250 G,1,2500,2500
+NF-0089,2026-11-19,Inside city,Islamabad,Cash on delivery,Delivered,METHRAY-250-G,Methray,Masala and Spices,250 G,3,130,390
+NF-0238,2026-11-19,Inside city,Islamabad,Bank transfer,Delivered,POPPY-SEED-OIL-250-ML,Poppy Seed Oil,Oils,250 ML,1,1500,1500
+NF-0238,2026-11-19,Inside city,Islamabad,Bank transfer,Delivered,SUNFLOWER-SEEDS-250-G,Sunflower Seeds,Rice and Dry Fruits,250 G,1,400,400
+NF-0238,2026-11-19,Inside city,Islamabad,Bank transfer,Delivered,CASTOR-OIL-250-ML,Castor Oil,Oils,250 ML,1,750,750
+NF-0268,2026-11-19,Inside city,Islamabad,Cash on delivery,Delivered,DAAR-CHEENI-SALON-250-G,Daar Cheeni (Salon),Masala and Spices,250 G,1,600,600
+NF-0268,2026-11-19,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-1-L,Taramira Oil,Oils,1 L,3,1600,4800
+NF-0313,2026-11-19,Inside city,Islamabad,Cash on delivery,Cancelled,TOTA-1-KG,Tota,Rice and Dry Fruits,1 KG,1,240,240
+NF-0313,2026-11-19,Inside city,Islamabad,Cash on delivery,Cancelled,DESI-GHEE-1KG,Desi Ghee 1KG,Kitchen Must Haves,,1,3300,3300
+NF-0321,2026-11-19,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,3,400,1200
+NF-0321,2026-11-19,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1,1500,1500
+NF-0108,2026-11-20,Inside city,Islamabad,Cash on delivery,Delivered,ISPAGHOL-SAALIM-250-G,Ispaghol Saalim,Seasonal Health,250 G,1,320,320
+NF-0108,2026-11-20,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-1-L,Olive Oil Pomace (Imported),Oils,1 L,3,4400,13200
+NF-0133,2026-11-20,Outside city,Lahore,Bank transfer,Delivered,FRESH-JAMUN-VINEGAR-250-ML,Fresh Jamun Vinegar,Herbal Blends,250 ML,1,600,600
+NF-0133,2026-11-20,Outside city,Lahore,Bank transfer,Delivered,KHASHKHASH-250-G,Khashkhash,Seasonal Health,250 G,1,400,400
+NF-0133,2026-11-20,Outside city,Lahore,Bank transfer,Delivered,SHIKA-KAI-250-G,Shika kai,Hair and Body Care,250 G,1,200,200
+NF-0147,2026-11-20,Outside city,Karachi,Bank transfer,Delivered,FLAX-SEED-OIL-110-ML,Flax Seed Oil,Oils,110 ML,1,350,350
+NF-0147,2026-11-20,Outside city,Karachi,Bank transfer,Delivered,TUKHM-E-BALANGA-250-G,Tukhm e Balanga,Seasonal Health,250 G,1,330,330
+NF-0272,2026-11-20,Inside city,Islamabad,Bank transfer,Delivered,ROSEMARY-250-G,Rosemary,Hair and Body Care,250 G,1,630,630
+NF-0272,2026-11-20,Inside city,Islamabad,Bank transfer,Delivered,HONEY-SIDR-BERI-SMALL-BEE-950G,Honey Sidr(Beri Small bee)950g,Kitchen Must Haves,,1,5700,5700
+NF-0272,2026-11-20,Inside city,Islamabad,Bank transfer,Delivered,DESI-GHEE-1KG,Desi Ghee 1KG,Kitchen Must Haves,,1,3300,3300
+NF-0327,2026-11-20,Outside city,Multan,Easypaisa/JazzCash,Returned,BLACK-SEED-OIL-250-ML,Black Seed Oil,Oils,250 ML,1,1500,1500
+NF-0063,2026-11-21,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ZEERA-250-G,Zeera,Masala and Spices,250 G,2,420,840
+NF-0088,2026-11-21,Outside city,Multan,Cash on delivery,Delivered,DAAR-CHEENI-INDIAN-250-G,Daar Cheeni (Indian),Masala and Spices,250 G,1,330,330
+NF-0179,2026-11-21,Inside city,Islamabad,Cash on delivery,Returned,BLACK-SEED-250-G,Black Seed,Seasonal Health,250 G,1,350,350
+NF-0179,2026-11-21,Inside city,Islamabad,Cash on delivery,Returned,DAAGHI-1-KG,Daaghi,Rice and Dry Fruits,1 KG,1,340,340
+NF-0187,2026-11-21,Inside city,Islamabad,Cash on delivery,Delivered,PISTACHIO-250-G,Pistachio,Rice and Dry Fruits,250 G,1,2500,2500
+NF-0187,2026-11-21,Inside city,Islamabad,Cash on delivery,Delivered,FLAX-SEED-OIL-500-ML,Flax Seed Oil,Oils,500 ML,1,1200,1200
+NF-0097,2026-11-22,Inside city,Islamabad,Cash on delivery,Delivered,MISRI-250-G,Misri,Masala and Spices,250 G,1,150,150
+NF-0134,2026-11-22,Inside city,Islamabad,Cash on delivery,Delivered,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,1,3000,3000
+NF-0134,2026-11-22,Inside city,Islamabad,Cash on delivery,Delivered,SUNFLOWER-SEEDS-250-G,Sunflower Seeds,Rice and Dry Fruits,250 G,1,400,400
+NF-0134,2026-11-22,Inside city,Islamabad,Cash on delivery,Delivered,DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,1,250,250
+NF-0180,2026-11-22,Outside city,Rawalpindi,Easypaisa/JazzCash,Delivered,FRESH-JAMUN-VINEGAR-250-ML,Fresh Jamun Vinegar,Herbal Blends,250 ML,1,600,600
+NF-0186,2026-11-22,Outside city,Rawalpindi,Bank transfer,Delivered,FLAX-SEED-OIL-1-L,Flax Seed Oil,Oils,1 L,1,2400,2400
+NF-0186,2026-11-22,Outside city,Rawalpindi,Bank transfer,Delivered,PINK-HIMALAYAN-SALT-1-KG,Pink Himalayan Salt,Kitchen Must Haves,1 KG,2,120,240
+NF-0186,2026-11-22,Outside city,Rawalpindi,Bank transfer,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-1-L,Olive Oil Extra Virgin (Imported),Oils,1 L,1,5600,5600
+NF-0195,2026-11-22,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,1,400,400
+NF-0341,2026-11-22,Inside city,Islamabad,Bank transfer,Delivered,CANOLA-OIL-500-ML,Canola Oil,Oils,500 ML,1,450,450
+NF-0341,2026-11-22,Inside city,Islamabad,Bank transfer,Delivered,GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,2,500,1000
+NF-0341,2026-11-22,Inside city,Islamabad,Bank transfer,Delivered,MUSTARD-OIL-1-L,Mustard Oil,Oils,1 L,1,800,800
+NF-0038,2026-11-23,Outside city,Karachi,Cash on delivery,Delivered,WILD-OLIVE-OIL-500-ML,Wild Olive Oil,Oils,500 ML,1,2800,2800
+NF-0038,2026-11-23,Outside city,Karachi,Cash on delivery,Delivered,ILAICHI-BARI-INDIAN-250-G,ilaichi(Bari) Indian,Masala and Spices,250 G,1,2100,2100
+NF-0161,2026-11-23,Outside city,Peshawar,Cash on delivery,Cancelled,SAFED-MIRCH-250-G,Safed Mirch,Masala and Spices,250 G,2,1250,2500
+NF-0226,2026-11-23,Outside city,Karachi,Easypaisa/JazzCash,Delivered,WILD-OLIVE-OIL-250-ML,Wild Olive Oil,Oils,250 ML,1,1400,1400
+NF-0371,2026-11-23,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SAAGUDANA-250-G,SaaguDana,Seasonal Health,250 G,2,170,340
+NF-0371,2026-11-23,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,AAMLA-100-G,Aamla,Hair and Body Care,100 G,1,200,200
+NF-0230,2026-11-24,Outside city,Lahore,Bank transfer,Delivered,GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,1,500,500
+NF-0230,2026-11-24,Outside city,Lahore,Bank transfer,Delivered,OLIVE-OIL-POMACE-IMPORTED-1-L,Olive Oil Pomace (Imported),Oils,1 L,1,4400,4400
+NF-0230,2026-11-24,Outside city,Lahore,Bank transfer,Delivered,ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,1,2250,2250
+NF-0302,2026-11-24,Outside city,Lahore,Cash on delivery,Delivered,SKIN-ELIXIR-FOR-DRY-SKIN-60-ML,Skin Elixir (for dry skin),Herbal Blends,60 ML,1,700,700
+NF-0062,2026-11-25,Inside city,Islamabad,Bank transfer,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,3,1400,4200
+NF-0062,2026-11-25,Inside city,Islamabad,Bank transfer,Delivered,TOTA-1-KG,Tota,Rice and Dry Fruits,1 KG,3,240,720
+NF-0077,2026-11-25,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SAFED-MIRCH-250-G,Safed Mirch,Masala and Spices,250 G,1,1250,1250
+NF-0077,2026-11-25,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,JAIFAL-250-G,Jaifal,Masala and Spices,250 G,1,600,600
+NF-0077,2026-11-25,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,MAGIC-MASSAGE-PAIN-RELIEF-50-ML,Magic Massage (pain relief),Herbal Blends,50 ML,1,750,750
+NF-0078,2026-11-25,Outside city,Multan,Cash on delivery,Delivered,ONION-SEED-OIL-500-ML,Onion Seed Oil,Oils,500 ML,2,12000,24000
+NF-0078,2026-11-25,Outside city,Multan,Cash on delivery,Delivered,PHITKARI-250-G,Phitkari,Hair and Body Care,250 G,1,120,120
+NF-0078,2026-11-25,Outside city,Multan,Cash on delivery,Delivered,SESAME-SEEDS-250-G,Sesame Seeds,Seasonal Health,250 G,1,200,200
+NF-0132,2026-11-25,Outside city,Karachi,Bank transfer,Returned,BLACK-SEED-OIL-250-ML,Black Seed Oil,Oils,250 ML,1,1500,1500
+NF-0191,2026-11-25,Inside city,Islamabad,Bank transfer,Delivered,POPPY-SEED-OIL-250-ML,Poppy Seed Oil,Oils,250 ML,1,1500,1500
+NF-0260,2026-11-25,Outside city,Multan,Cash on delivery,Cancelled,WILD-OLIVE-OIL-60-ML,Wild Olive Oil,Oils,60 ML,1,400,400
+NF-0261,2026-11-25,Inside city,Islamabad,Cash on delivery,Delivered,ALMOND-MASSAGE-OIL-250-ML,Almond Massage Oil,Oils,250 ML,1,1500,1500
+NF-0394,2026-11-25,Inside city,Islamabad,Cash on delivery,Returned,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-60-ML,Olive Oil Extra Virgin (Imported),Oils,60 ML,1,400,400
+NF-0394,2026-11-25,Inside city,Islamabad,Cash on delivery,Returned,WALNUT-250-G,Walnut,Rice and Dry Fruits,250 G,1,800,800
+NF-0394,2026-11-25,Inside city,Islamabad,Cash on delivery,Returned,WILD-OLIVE-OIL-1-L,Wild Olive Oil,Oils,1 L,1,5600,5600
+NF-0398,2026-11-25,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,KAALA-NAMAK-1-KG,Kaala Namak,Kitchen Must Haves,1 KG,1,160,160
+NF-0398,2026-11-25,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ALMOND-EDIBLE-OIL-110-ML,Almond Edible Oil,Oils,110 ML,1,1150,1150
+NF-0398,2026-11-25,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,BESAN-1-KG,Besan,Kitchen Must Haves,1 KG,1,380,380
+NF-0399,2026-11-25,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-110-ML,Taramira Oil,Oils,110 ML,1,250,250
+NF-0021,2026-11-26,Inside city,Islamabad,Bank transfer,Delivered,DAAR-CHEENI-INDIAN-250-G,Daar Cheeni (Indian),Masala and Spices,250 G,1,330,330
+NF-0032,2026-11-26,Outside city,Peshawar,Cash on delivery,Cancelled,RAISINS-250-G,Raisins,Rice and Dry Fruits,250 G,1,400,400
+NF-0032,2026-11-26,Outside city,Peshawar,Cash on delivery,Cancelled,SOYBEAN-OIL-1-L,Soybean Oil,Oils,1 L,1,1000,1000
+NF-0032,2026-11-26,Outside city,Peshawar,Cash on delivery,Cancelled,HONEY-SIDR-BERI-LARGE-BEE-950G,Honey Sidr(Beri Large bee)950g,Kitchen Must Haves,,1,4700,4700
+NF-0173,2026-11-26,Inside city,Islamabad,Cash on delivery,Delivered,DESI-GHEE-500G,Desi Ghee 500G,Kitchen Must Haves,,1,1700,1700
+NF-0178,2026-11-26,Outside city,Rawalpindi,Cash on delivery,Cancelled,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0178,2026-11-26,Outside city,Rawalpindi,Cash on delivery,Cancelled,ALMOND-EDIBLE-OIL-500-ML,Almond Edible Oil,Oils,500 ML,1,4500,4500
+NF-0178,2026-11-26,Outside city,Rawalpindi,Cash on delivery,Cancelled,ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,1,2250,2250
+NF-0212,2026-11-26,Outside city,Rawalpindi,Cash on delivery,Delivered,SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,1,250,250
+NF-0213,2026-11-26,Inside city,Islamabad,Cash on delivery,Delivered,PHOOL-GULAB-250-G,Phool Gulab,Hair and Body Care,250 G,1,170,170
+NF-0213,2026-11-26,Inside city,Islamabad,Cash on delivery,Delivered,DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,2,250,500
+NF-0275,2026-11-26,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SESAME-OIL-60-ML,Sesame Oil,Oils,60 ML,1,250,250
+NF-0323,2026-11-26,Inside city,Islamabad,Cash on delivery,Delivered,IMLI-250-G,Imli,Masala and Spices,250 G,1,150,150
+NF-0323,2026-11-26,Inside city,Islamabad,Cash on delivery,Delivered,WILD-OLIVE-OIL-60-ML,Wild Olive Oil,Oils,60 ML,3,400,1200
+NF-0009,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,HONEY-SIDR-BERI-SMALL-BEE-150G,Honey Sidr(Beri Small bee)150g,Kitchen Must Haves,,1,900,900
+NF-0009,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,CASTOR-OIL-110-ML,Castor Oil,Oils,110 ML,1,400,400
+NF-0009,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,MIRCH-POWDER-250-G,Mirch Powder,Masala and Spices,250 G,1,320,320
+NF-0029,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,COCONUT-OIL-250-ML,Coconut Oil,Oils,250 ML,1,800,800
+NF-0029,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,CASTOR-OIL-1-L,Castor Oil,Oils,1 L,1,3000,3000
+NF-0029,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,1,400,400
+NF-0082,2026-11-27,Outside city,Multan,Cash on delivery,Cancelled,ONION-SEED-OIL-60-ML,Onion Seed Oil,Oils,60 ML,1,1600,1600
+NF-0188,2026-11-27,Outside city,Karachi,Cash on delivery,Delivered,MUSTARD-OIL-500-ML,Mustard Oil,Oils,500 ML,1,400,400
+NF-0188,2026-11-27,Outside city,Karachi,Cash on delivery,Delivered,ILAICHI-SABZ-100-G,ilaichi(Sabz),Masala and Spices,100 G,2,1430,2860
+NF-0206,2026-11-27,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SOYBEAN-OIL-1-L,Soybean Oil,Oils,1 L,2,1000,2000
+NF-0236,2026-11-27,Outside city,Rawalpindi,Cash on delivery,Delivered,ISPAGHOL-CHILKA-250-G,Ispaghol Chilka,Seasonal Health,250 G,1,1050,1050
+NF-0262,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,1,2800,2800
+NF-0262,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,ZEERA-250-G,Zeera,Masala and Spices,250 G,1,420,420
+NF-0262,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,METHI-DANA-250-G,Methi Dana,Masala and Spices,250 G,1,450,450
+NF-0270,2026-11-27,Inside city,Islamabad,Bank transfer,Delivered,ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,2,1500,3000
+NF-0270,2026-11-27,Inside city,Islamabad,Bank transfer,Delivered,HAAZMA-PHAKKI-DIGESTIVE-70-G,Haazma phakki (digestive),Herbal Blends,70 G,2,250,500
+NF-0270,2026-11-27,Inside city,Islamabad,Bank transfer,Delivered,TARAMIRA-OIL-1-L,Taramira Oil,Oils,1 L,1,1600,1600
+NF-0311,2026-11-27,Inside city,Islamabad,Bank transfer,Delivered,BLACK-SEED-OIL-500-ML,Black Seed Oil,Oils,500 ML,1,3000,3000
+NF-0322,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,BLACK-SEED-OIL-250-ML,Black Seed Oil,Oils,250 ML,2,1500,3000
+NF-0322,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,HONEY-SIDR-BERI-SMALL-BEE-150G,Honey Sidr(Beri Small bee)150g,Kitchen Must Haves,,2,900,1800
+NF-0322,2026-11-27,Inside city,Islamabad,Cash on delivery,Delivered,OLIVE-OIL-POMACE-IMPORTED-60-ML,Olive Oil Pomace (Imported),Oils,60 ML,2,350,700
+NF-0395,2026-11-27,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,MUSTARD-OIL-500-ML,Mustard Oil,Oils,500 ML,1,400,400
+NF-0395,2026-11-27,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SAAGUDANA-250-G,SaaguDana,Seasonal Health,250 G,1,170,170
+NF-0395,2026-11-27,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,BESAN-1-KG,Besan,Kitchen Must Haves,1 KG,1,380,380
+NF-0002,2026-11-28,Inside city,Islamabad,Bank transfer,Delivered,PINK-HIMALAYAN-SALT-1-KG,Pink Himalayan Salt,Kitchen Must Haves,1 KG,2,120,240
+NF-0002,2026-11-28,Inside city,Islamabad,Bank transfer,Delivered,ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,1,170,170
+NF-0002,2026-11-28,Inside city,Islamabad,Bank transfer,Delivered,HAIR-ELIXIR-HAIRFALL-CONTROL-100-ML,Hair Elixir (hairfall control),Herbal Blends,100 ML,1,1000,1000
+NF-0017,2026-11-28,Inside city,Islamabad,Cash on delivery,Delivered,FLAX-SEED-OIL-500-ML,Flax Seed Oil,Oils,500 ML,1,1200,1200
+NF-0043,2026-11-28,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,JAIFAL-250-G,Jaifal,Masala and Spices,250 G,1,600,600
+NF-0085,2026-11-28,Outside city,Peshawar,Bank transfer,Delivered,HONEY-SIDR-BERI-SMALL-BEE-950G,Honey Sidr(Beri Small bee)950g,Kitchen Must Haves,,1,5700,5700
+NF-0085,2026-11-28,Outside city,Peshawar,Bank transfer,Delivered,MAGIC-MASSAGE-PAIN-RELIEF-50-ML,Magic Massage (pain relief),Herbal Blends,50 ML,1,750,750
+NF-0189,2026-11-28,Outside city,Rawalpindi,Bank transfer,Delivered,DAAGHI-1-KG,Daaghi,Rice and Dry Fruits,1 KG,2,340,680
+NF-0189,2026-11-28,Outside city,Rawalpindi,Bank transfer,Delivered,ONION-SEED-OIL-1-L,Onion Seed Oil,Oils,1 L,3,24000,72000
+NF-0211,2026-11-28,Inside city,Islamabad,Cash on delivery,Delivered,JALVATRI-250-G,Jalvatri,Masala and Spices,250 G,1,2500,2500
+NF-0211,2026-11-28,Inside city,Islamabad,Cash on delivery,Delivered,HONEY-SIDR-BERI-LARGE-BEE-950G,Honey Sidr(Beri Large bee)950g,Kitchen Must Haves,,2,4700,9400
+NF-0127,2026-11-29,Inside city,Islamabad,Cash on delivery,Delivered,GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,1,500,500
+NF-0363,2026-11-29,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,ZAAFRAN-1-G,Zaafran,Masala and Spices,1 G,1,400,400
+NF-0363,2026-11-29,Inside city,Islamabad,Easypaisa/JazzCash,Delivered,SKIN-ELIXIR-FOR-DRY-SKIN-60-ML,Skin Elixir (for dry skin),Herbal Blends,60 ML,3,700,2100
+NF-0251,2026-11-30,Outside city,Karachi,Easypaisa/JazzCash,Delivered,OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1,1400,1400
+NF-0251,2026-11-30,Outside city,Karachi,Easypaisa/JazzCash,Delivered,DESI-GHEE-1KG,Desi Ghee 1KG,Kitchen Must Haves,,1,3300,3300
+NF-0251,2026-11-30,Outside city,Karachi,Easypaisa/JazzCash,Delivered,BLACK-SEED-OIL-1-L,Black Seed Oil,Oils,1 L,1,6000,6000
+NF-0333,2026-11-30,Inside city,Islamabad,Easypaisa/JazzCash,Cancelled,SOYBEAN-OIL-500-ML,Soybean Oil,Oils,500 ML,1,500,500

@@ -1,0 +1,9 @@
+NFOS MANAGEMENT POLICY (classroom version for the synthetic order data)
+Cancellation rate below 5%: acceptable.
+Cancellation rate from 5% to 10% inclusive: monitor every month.
+Cancellation rate above 10%: management intervention required.
+Cancellation: any customer group (zone + payment) above 10% needs its own action plan.
+Product judgement: only judge a product's failure rate if it has at least 10 line items; otherwise report "too little data".
+Finance: report the rupee value lost next to every cancellation finding.
+Recommendation rule: every recommendation must quote the numbers it is based on.
+Approval: price changes, discontinuing products or stopping cash on delivery need the owner's approval.

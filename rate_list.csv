@@ -1,0 +1,187 @@
+product_id,name,category,size,price_pkr,in_stock,source
+TARAMIRA-OIL-1-L,Taramira Oil,Oils,1 L,1600,True,PDF page 10 (typed in)
+TARAMIRA-OIL-500-ML,Taramira Oil,Oils,500 ML,800,True,PDF page 10 (typed in)
+TARAMIRA-OIL-250-ML,Taramira Oil,Oils,250 ML,400,True,PDF page 10 (typed in)
+TARAMIRA-OIL-110-ML,Taramira Oil,Oils,110 ML,250,True,PDF page 10 (typed in)
+TARAMIRA-OIL-60-ML,Taramira Oil,Oils,60 ML,200,True,PDF page 10 (typed in)
+SESAME-OIL-1-L,Sesame Oil,Oils,1 L,2400,True,PDF page 10 (typed in)
+SESAME-OIL-500-ML,Sesame Oil,Oils,500 ML,1200,True,PDF page 10 (typed in)
+SESAME-OIL-250-ML,Sesame Oil,Oils,250 ML,600,True,PDF page 10 (typed in)
+SESAME-OIL-110-ML,Sesame Oil,Oils,110 ML,350,True,PDF page 10 (typed in)
+SESAME-OIL-60-ML,Sesame Oil,Oils,60 ML,250,True,PDF page 10 (typed in)
+BLACK-SEED-OIL-1-L,Black Seed Oil,Oils,1 L,6000,True,PDF page 10 (typed in)
+BLACK-SEED-OIL-500-ML,Black Seed Oil,Oils,500 ML,3000,True,PDF page 10 (typed in)
+BLACK-SEED-OIL-250-ML,Black Seed Oil,Oils,250 ML,1500,True,PDF page 10 (typed in)
+BLACK-SEED-OIL-110-ML,Black Seed Oil,Oils,110 ML,800,True,PDF page 10 (typed in)
+BLACK-SEED-OIL-60-ML,Black Seed Oil,Oils,60 ML,500,True,PDF page 10 (typed in)
+FLAX-SEED-OIL-1-L,Flax Seed Oil,Oils,1 L,2400,True,PDF page 10 (typed in)
+FLAX-SEED-OIL-500-ML,Flax Seed Oil,Oils,500 ML,1200,True,PDF page 10 (typed in)
+FLAX-SEED-OIL-250-ML,Flax Seed Oil,Oils,250 ML,600,True,PDF page 10 (typed in)
+FLAX-SEED-OIL-110-ML,Flax Seed Oil,Oils,110 ML,350,True,PDF page 10 (typed in)
+FLAX-SEED-OIL-60-ML,Flax Seed Oil,Oils,60 ML,250,True,PDF page 10 (typed in)
+CASTOR-OIL-1-L,Castor Oil,Oils,1 L,3000,True,PDF page 10 (typed in)
+CASTOR-OIL-500-ML,Castor Oil,Oils,500 ML,1500,True,PDF page 10 (typed in)
+CASTOR-OIL-250-ML,Castor Oil,Oils,250 ML,750,True,PDF page 10 (typed in)
+CASTOR-OIL-110-ML,Castor Oil,Oils,110 ML,400,True,PDF page 10 (typed in)
+CASTOR-OIL-60-ML,Castor Oil,Oils,60 ML,250,True,PDF page 10 (typed in)
+ALMOND-MASSAGE-OIL-1-L,Almond Massage Oil,Oils,1 L,6000,True,PDF page 10 (typed in)
+ALMOND-MASSAGE-OIL-500-ML,Almond Massage Oil,Oils,500 ML,3000,True,PDF page 10 (typed in)
+ALMOND-MASSAGE-OIL-250-ML,Almond Massage Oil,Oils,250 ML,1500,True,PDF page 10 (typed in)
+ALMOND-MASSAGE-OIL-110-ML,Almond Massage Oil,Oils,110 ML,800,True,PDF page 10 (typed in)
+ALMOND-MASSAGE-OIL-60-ML,Almond Massage Oil,Oils,60 ML,450,True,PDF page 10 (typed in)
+ALMOND-EDIBLE-OIL-1-L,Almond Edible Oil,Oils,1 L,9000,True,PDF page 10 (typed in)
+ALMOND-EDIBLE-OIL-500-ML,Almond Edible Oil,Oils,500 ML,4500,True,PDF page 10 (typed in)
+ALMOND-EDIBLE-OIL-250-ML,Almond Edible Oil,Oils,250 ML,2250,True,PDF page 10 (typed in)
+ALMOND-EDIBLE-OIL-110-ML,Almond Edible Oil,Oils,110 ML,1150,True,PDF page 10 (typed in)
+ALMOND-EDIBLE-OIL-60-ML,Almond Edible Oil,Oils,60 ML,650,True,PDF page 10 (typed in)
+POPPY-SEED-OIL-1-L,Poppy Seed Oil,Oils,1 L,6000,True,PDF page 10 (typed in)
+POPPY-SEED-OIL-500-ML,Poppy Seed Oil,Oils,500 ML,3000,True,PDF page 10 (typed in)
+POPPY-SEED-OIL-250-ML,Poppy Seed Oil,Oils,250 ML,1500,True,PDF page 10 (typed in)
+POPPY-SEED-OIL-110-ML,Poppy Seed Oil,Oils,110 ML,800,True,PDF page 10 (typed in)
+POPPY-SEED-OIL-60-ML,Poppy Seed Oil,Oils,60 ML,400,True,PDF page 10 (typed in)
+ONION-SEED-OIL-1-L,Onion Seed Oil,Oils,1 L,24000,True,PDF page 10 (typed in)
+ONION-SEED-OIL-500-ML,Onion Seed Oil,Oils,500 ML,12000,True,PDF page 10 (typed in)
+ONION-SEED-OIL-250-ML,Onion Seed Oil,Oils,250 ML,6000,True,PDF page 10 (typed in)
+ONION-SEED-OIL-110-ML,Onion Seed Oil,Oils,110 ML,3000,True,PDF page 10 (typed in)
+ONION-SEED-OIL-60-ML,Onion Seed Oil,Oils,60 ML,1600,True,PDF page 10 (typed in)
+WILD-OLIVE-OIL-1-L,Wild Olive Oil,Oils,1 L,5600,True,PDF page 10 (typed in)
+WILD-OLIVE-OIL-500-ML,Wild Olive Oil,Oils,500 ML,2800,True,PDF page 10 (typed in)
+WILD-OLIVE-OIL-250-ML,Wild Olive Oil,Oils,250 ML,1400,True,PDF page 10 (typed in)
+WILD-OLIVE-OIL-110-ML,Wild Olive Oil,Oils,110 ML,700,True,PDF page 10 (typed in)
+WILD-OLIVE-OIL-60-ML,Wild Olive Oil,Oils,60 ML,400,True,PDF page 10 (typed in)
+OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-1-L,Olive Oil Extra Virgin (Imported),Oils,1 L,5600,True,PDF page 10 (typed in)
+OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-500-ML,Olive Oil Extra Virgin (Imported),Oils,500 ML,2800,True,PDF page 10 (typed in)
+OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-250-ML,Olive Oil Extra Virgin (Imported),Oils,250 ML,1400,True,PDF page 10 (typed in)
+OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-110-ML,Olive Oil Extra Virgin (Imported),Oils,110 ML,700,True,PDF page 10 (typed in)
+OLIVE-OIL-EXTRA-VIRGIN-IMPORTED-60-ML,Olive Oil Extra Virgin (Imported),Oils,60 ML,400,True,PDF page 10 (typed in)
+OLIVE-OIL-POMACE-IMPORTED-1-L,Olive Oil Pomace (Imported),Oils,1 L,4400,True,PDF page 10 (typed in)
+OLIVE-OIL-POMACE-IMPORTED-500-ML,Olive Oil Pomace (Imported),Oils,500 ML,2200,True,PDF page 10 (typed in)
+OLIVE-OIL-POMACE-IMPORTED-250-ML,Olive Oil Pomace (Imported),Oils,250 ML,1100,True,PDF page 10 (typed in)
+OLIVE-OIL-POMACE-IMPORTED-110-ML,Olive Oil Pomace (Imported),Oils,110 ML,600,True,PDF page 10 (typed in)
+OLIVE-OIL-POMACE-IMPORTED-60-ML,Olive Oil Pomace (Imported),Oils,60 ML,350,True,PDF page 10 (typed in)
+MUSTARD-OIL-1-L,Mustard Oil,Oils,1 L,800,True,PDF page 10 (typed in)
+MUSTARD-OIL-500-ML,Mustard Oil,Oils,500 ML,400,True,PDF page 10 (typed in)
+MUSTARD-OIL-5-L,Mustard Oil,Oils,5 L,4000,True,PDF page 10 (typed in)
+CANOLA-OIL-1-L,Canola Oil,Oils,1 L,850,True,PDF page 10 (typed in)
+CANOLA-OIL-500-ML,Canola Oil,Oils,500 ML,450,True,PDF page 10 (typed in)
+CANOLA-OIL-5-L,Canola Oil,Oils,5 L,4250,True,PDF page 10 (typed in)
+SOYBEAN-OIL-1-L,Soybean Oil,Oils,1 L,1000,True,PDF page 10 (typed in)
+SOYBEAN-OIL-500-ML,Soybean Oil,Oils,500 ML,500,True,PDF page 10 (typed in)
+SOYBEAN-OIL-250-ML,Soybean Oil,Oils,250 ML,250,True,PDF page 10 (typed in)
+SOYBEAN-OIL-5-L,Soybean Oil,Oils,5 L,4800,True,PDF page 10 (typed in)
+COCONUT-OIL-1-L,Coconut Oil,Oils,1 L,3200,True,PDF page 10 (typed in)
+COCONUT-OIL-500-ML,Coconut Oil,Oils,500 ML,1600,True,PDF page 10 (typed in)
+COCONUT-OIL-250-ML,Coconut Oil,Oils,250 ML,800,True,PDF page 10 (typed in)
+COCONUT-OIL-JAR-180-G,Coconut Oil Jar,Oils,180 G,600,True,PDF page 10 (typed in)
+ALMOND-OIL-250-ML,Almond Oil,Oils,250 ML,1500,True,PDF page 1
+AAMLA-OIL-INFUSED-250-ML,Aamla Oil(infused),Oils,250 ML,600,True,PDF page 1
+HAIR-ELIXIR-HAIRFALL-CONTROL-100-ML,Hair Elixir (hairfall control),Herbal Blends,100 ML,1000,True,PDF page 2
+ZERO-DANDRUFF-100-ML,Zero Dandruff,Herbal Blends,100 ML,500,True,PDF page 2
+HERBAL-SHAMPOO,Herbal Shampoo,Herbal Blends,,,False,PDF page 2
+MAGIC-MASSAGE-PAIN-RELIEF-50-ML,Magic Massage (pain relief),Herbal Blends,50 ML,750,True,PDF page 2
+SKIN-ELIXIR-FOR-DRY-SKIN-60-ML,Skin Elixir (for dry skin),Herbal Blends,60 ML,700,True,PDF page 2
+MAX-POWER-OIL,Max Power Oil,Herbal Blends,,,False,PDF page 2
+DENTAL-POWDER-TEETH-CLEANER-60-G,Dental Powder (teeth cleaner),Herbal Blends,60 G,250,True,PDF page 2
+HAAZMA-PHAKKI-DIGESTIVE-70-G,Haazma phakki (digestive),Herbal Blends,70 G,250,True,PDF page 2
+FIGS-IN-OLIVE-230-G,Figs in Olive,Herbal Blends,230 G,1750,True,PDF page 2
+APPLE-CIDER-VINEGER,Apple Cider Vineger,Herbal Blends,,,False,PDF page 2
+GREEN-GRAPES-VINEGAR-250-ML,Green Grapes Vinegar,Herbal Blends,250 ML,500,True,PDF page 2
+FRESH-JAMUN-VINEGAR-250-ML,Fresh Jamun Vinegar,Herbal Blends,250 ML,600,True,PDF page 2
+HEART-CARE-TONIC,Heart Care Tonic,Herbal Blends,,,False,PDF page 2
+DESI-GHEE-1KG,Desi Ghee 1KG,Kitchen Must Haves,,3300,True,PDF page 3
+DESI-GHEE-700G,Desi Ghee 700G,Kitchen Must Haves,,2400,True,PDF page 3
+DESI-GHEE-500G,Desi Ghee 500G,Kitchen Must Haves,,1700,True,PDF page 3
+HONEY-SIDR-BERI-LARGE-BEE-950G,Honey Sidr(Beri Large bee)950g,Kitchen Must Haves,,4700,True,PDF page 3
+HONEY-SIDR-BERI-LARGE-BEE-450G,Honey Sidr(Beri Large bee)450g,Kitchen Must Haves,,2250,True,PDF page 3
+HONEY-SIDR-BERI-LARGE-BEE-150G,Honey Sidr(Beri Large bee)150g,Kitchen Must Haves,,750,True,PDF page 3
+HONEY-SIDR-BERI-SMALL-BEE-950G,Honey Sidr(Beri Small bee)950g,Kitchen Must Haves,,5700,True,PDF page 3
+HONEY-SIDR-BERI-SMALL-BEE-450G,Honey Sidr(Beri Small bee)450g,Kitchen Must Haves,,2700,True,PDF page 3
+HONEY-SIDR-BERI-SMALL-BEE-150G,Honey Sidr(Beri Small bee)150g,Kitchen Must Haves,,900,True,PDF page 3
+GURR-JAGGERY-1-KG,Gurr (Jaggery),Kitchen Must Haves,1 KG,360,True,PDF page 3
+PINK-HIMALAYAN-SALT-1-KG,Pink Himalayan Salt,Kitchen Must Haves,1 KG,120,True,PDF page 3
+BESAN-1-KG,Besan,Kitchen Must Haves,1 KG,380,True,PDF page 3
+SUGAR-FREE-AATA-1-KG,Sugar Free AATA,Kitchen Must Haves,1 KG,400,True,PDF page 3
+MULTI-GRAIN-AATA-1-KG,Multi Grain AATA,Kitchen Must Haves,1 KG,400,True,PDF page 3
+KAALA-NAMAK-1-KG,Kaala Namak,Kitchen Must Haves,1 KG,160,True,PDF page 3
+BASMATI-SUPER-1-KG,Basmati Super,Rice and Dry Fruits,1 KG,380,True,PDF page 4
+TOTA-1-KG,Tota,Rice and Dry Fruits,1 KG,240,True,PDF page 4
+DAAGHI-1-KG,Daaghi,Rice and Dry Fruits,1 KG,340,True,PDF page 4
+ALMOND-250-G,Almond,Rice and Dry Fruits,250 G,950,True,PDF page 4
+CASHEW-SALTED-250-G,Cashew(salted),Rice and Dry Fruits,250 G,950,True,PDF page 4
+DRY-APRICOT-250-G,Dry Apricot,Rice and Dry Fruits,250 G,250,True,PDF page 4
+GOLDEN-RAISINS-MUNAKKA-250-G,Golden Raisins(Munakka),Rice and Dry Fruits,250 G,350,True,PDF page 4
+DRY-FIGS-250-G,Dry Figs,Rice and Dry Fruits,250 G,800,True,PDF page 4
+PISTACHIO-250-G,Pistachio,Rice and Dry Fruits,250 G,2500,True,PDF page 4
+PISTACHIO-WITH-SHELL-SALTED,"Pistachio with shell, SALTED",Rice and Dry Fruits,,,False,PDF page 4
+PUMPKIN-SEEDS-250-G,Pumpkin Seeds,Rice and Dry Fruits,250 G,600,True,PDF page 4
+RAISINS-250-G,Raisins,Rice and Dry Fruits,250 G,400,True,PDF page 4
+SUNFLOWER-SEEDS-250-G,Sunflower Seeds,Rice and Dry Fruits,250 G,400,True,PDF page 4
+WALNUT-250-G,Walnut,Rice and Dry Fruits,250 G,800,True,PDF page 4
+ROASTED-CHANNAY-250-G,Roasted Channay,Rice and Dry Fruits,250 G,170,True,PDF page 4
+BLACK-SEED-250-G,Black Seed,Seasonal Health,250 G,350,True,PDF page 5
+BLACK-SESAME-SEEDS-250-G,Black Sesame Seeds,Seasonal Health,250 G,250,True,PDF page 5
+CHIA-SEED-250-G,Chia Seed,Seasonal Health,250 G,400,True,PDF page 5
+FLAX-SEED-250-G,Flax Seed,Seasonal Health,250 G,150,True,PDF page 5
+GOND-KATEERA-250-G,Gond Kateera,Seasonal Health,250 G,500,True,PDF page 5
+ISPAGHOL-CHILKA-250-G,Ispaghol Chilka,Seasonal Health,250 G,1050,True,PDF page 5
+ISPAGHOL-SAALIM-250-G,Ispaghol Saalim,Seasonal Health,250 G,320,True,PDF page 5
+KHASHKHASH-250-G,Khashkhash,Seasonal Health,250 G,400,True,PDF page 5
+MAGHAZ-KADDU-250-G,Maghaz Kaddu,Seasonal Health,250 G,600,True,PDF page 5
+MAGHAZ-KHARBUZA-250-G,Maghaz Kharbuza,Seasonal Health,250 G,700,True,PDF page 5
+PHOOL-MAKHANAY-250-G,Phool Makhanay,Seasonal Health,250 G,1300,True,PDF page 5
+SAAGUDANA-250-G,SaaguDana,Seasonal Health,250 G,170,True,PDF page 5
+SESAME-SEEDS-250-G,Sesame Seeds,Seasonal Health,250 G,200,True,PDF page 5
+TUKHM-E-BALANGA-250-G,Tukhm e Balanga,Seasonal Health,250 G,330,True,PDF page 5
+GULQAND-1KG,Gulqand 1kg,Murabba and Masalas,,500,True,PDF page 6
+GULQAND-500G,Gulqand 500g,Murabba and Masalas,,280,True,PDF page 6
+CHAAT-MASALA-120-G,Chaat Masala,Murabba and Masalas,120 G,200,True,PDF page 6
+GARAM-MASALA-POWDER-250-G,Garam Masala Powder,Murabba and Masalas,250 G,650,True,PDF page 6
+GARAM-MASALA-SABIT-250-G,Garam Masala Sabit,Murabba and Masalas,250 G,650,True,PDF page 6
+HAANDI-MASALA-250-G,Haandi Masala,Murabba and Masalas,250 G,500,True,PDF page 6
+SAALAN-KHUSHBU-MASALA-100-G,Saalan Khushbu Masala,Murabba and Masalas,100 G,400,True,PDF page 6
+AALU-BUKHARA-KABULI-SOUR-250-G,Aalu bukhara Kabuli(Sour),Masala and Spices,250 G,500,True,PDF page 7
+AJWAIN-250-G,Ajwain,Masala and Spices,250 G,150,True,PDF page 7
+ANAAR-DAANA-MEETHA,Anaar Daana (Meetha),Masala and Spices,,,False,PDF page 7
+ANAAR-DAANA-KHATTA-250-G,Anaar Daana (Khatta),Masala and Spices,250 G,800,True,PDF page 7
+BADYAN-KHATAYI-250-G,Badyan Khatayi,Masala and Spices,250 G,450,True,PDF page 7
+DAAR-CHEENI-INDIAN-250-G,Daar Cheeni (Indian),Masala and Spices,250 G,330,True,PDF page 7
+DAAR-CHEENI-SALON-250-G,Daar Cheeni (Salon),Masala and Spices,250 G,600,True,PDF page 7
+DHANIA-SAABIT-250-G,Dhania Saabit,Masala and Spices,250 G,210,True,PDF page 7
+HALDI-250-G,Haldi,Masala and Spices,250 G,320,True,PDF page 7
+HEENG-10-G,Heeng,Masala and Spices,10 G,130,True,PDF page 7
+ILAICHI-SABZ-100-G,ilaichi(Sabz),Masala and Spices,100 G,1430,True,PDF page 7
+ILAICHI-BARI-250-G,ilaichi(Bari),Masala and Spices,250 G,1250,True,PDF page 7
+ILAICHI-BARI-INDIAN-250-G,ilaichi(Bari) Indian,Masala and Spices,250 G,2100,True,PDF page 7
+IMLI-250-G,Imli,Masala and Spices,250 G,150,True,PDF page 7
+JAIFAL-250-G,Jaifal,Masala and Spices,250 G,600,True,PDF page 7
+JALVATRI-250-G,Jalvatri,Masala and Spices,250 G,2500,True,PDF page 7
+KABAB-CHEENI-250-G,Kabab Cheeni,Masala and Spices,250 G,400,True,PDF page 7
+KALI-MIRCH-250-G,Kali Mirch,Masala and Spices,250 G,800,True,PDF page 8
+LOUNG-250-G,Loung,Masala and Spices,250 G,900,True,PDF page 8
+LOUNG-INDIAN-250-G,Loung Indian,Masala and Spices,250 G,1200,True,PDF page 8
+MEETHA-SODA-250-G,Meetha Soda,Masala and Spices,250 G,50,True,PDF page 8
+METHI-DANA-250-G,Methi Dana,Masala and Spices,250 G,450,True,PDF page 8
+METHI-QASURI-250-G,Methi Qasuri,Masala and Spices,250 G,200,True,PDF page 8
+METHRAY-250-G,Methray,Masala and Spices,250 G,130,True,PDF page 8
+MIRCH-DHARA-250-G,Mirch Dhara,Masala and Spices,250 G,300,True,PDF page 8
+MIRCH-GOL-250-G,Mirch Gol,Masala and Spices,250 G,300,True,PDF page 8
+MIRCH-KASHMIRI-250-G,Mirch Kashmiri,Masala and Spices,250 G,320,True,PDF page 8
+MIRCH-POWDER-250-G,Mirch Powder,Masala and Spices,250 G,320,True,PDF page 8
+MISRI-250-G,Misri,Masala and Spices,250 G,150,True,PDF page 8
+RAI-DANA-250-G,Rai Dana,Masala and Spices,250 G,500,True,PDF page 8
+SAFED-MIRCH-250-G,Safed Mirch,Masala and Spices,250 G,1250,True,PDF page 8
+SOUNF-250-G,Sounf,Masala and Spices,250 G,200,True,PDF page 8
+TEZZ-PATTA-250-G,Tezz Patta,Masala and Spices,250 G,320,True,PDF page 8
+ZAAFRAN-1-G,Zaafran,Masala and Spices,1 G,400,True,PDF page 8
+ZEERA-250-G,Zeera,Masala and Spices,250 G,420,True,PDF page 8
+AAMLA-100-G,Aamla,Hair and Body Care,100 G,200,True,PDF page 9
+REETHA-250-G,Reetha,Hair and Body Care,250 G,130,True,PDF page 9
+SHIKA-KAI-250-G,Shika kai,Hair and Body Care,250 G,200,True,PDF page 9
+ROSEMARY-250-G,Rosemary,Hair and Body Care,250 G,630,True,PDF page 9
+PHOOL-GULAB-250-G,Phool Gulab,Hair and Body Care,250 G,170,True,PDF page 9
+MULTANI-MITTI-250-G,Multani Mitti,Hair and Body Care,250 G,50,True,PDF page 9
+ZARSHAK-100-G,Zarshak,Hair and Body Care,100 G,300,True,PDF page 9
+HAREER-250-G,Hareer,Hair and Body Care,250 G,200,True,PDF page 9
+KALI-HAREER-250-G,Kali Hareer,Hair and Body Care,250 G,500,True,PDF page 9
+BAHERA-250-G,Bahera,Hair and Body Care,250 G,160,True,PDF page 9
+PHITKARI-250-G,Phitkari,Hair and Body Care,250 G,120,True,PDF page 9
